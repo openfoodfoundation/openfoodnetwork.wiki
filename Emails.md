@@ -26,6 +26,10 @@ Additionally, there are 6 emails related to subscriptions (**BROKEN** not workin
 17. order placement summary email (to the shop owner)
 18. confirmation summary email (to the shop owner)
 
+Stripe SCA
+
+19. Email requiring authorization from customer (to the customer)
+20. Email informing about payment pending from customer authorization (to the shop owner)
 
 NOTE: currently #5.1 #5.2 and #8 will not work in multi-language for orders placed by a GUEST user or by a customer created in the backoffice because it's difficult to persist guest user locale and there's no way to know what's the customer locale
 
