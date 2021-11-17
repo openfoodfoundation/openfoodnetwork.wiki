@@ -50,6 +50,8 @@
 * [[Sales Tax]]
 * [[Product amounts units]]
 * [[Stripe]]
+* [[Maps]]
+
 
 **Data and APIs**
 
