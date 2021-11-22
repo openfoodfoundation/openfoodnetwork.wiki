@@ -2,6 +2,7 @@
 
 **Development environment setup**
 
+* [[Learning Rails]]
 * [[Getting started|https://github.com/openfoodfoundation/openfoodnetwork/blob/master/GETTING_STARTED.md]]
 * [[Ubuntu|Development Environment Setup: Ubuntu]]
 * [[Debian|Development Environment Setup: Debian]]
