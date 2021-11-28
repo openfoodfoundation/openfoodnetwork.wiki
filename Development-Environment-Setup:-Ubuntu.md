@@ -5,7 +5,7 @@ This guide will help you set up a development environment for OFN on Ubuntu (tes
 
 ```bash
 # In all supported versions
-sudo apt-get install 
+sudo apt-get install \
   build-essential \
   curl \
   git \
