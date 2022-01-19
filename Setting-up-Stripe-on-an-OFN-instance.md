@@ -67,22 +67,22 @@ By clicking on the endpoint you just created you will see all its details. **Now
 ![](https://github.com/openfoodfoundation/openfoodnetwork/wiki/stripe_webhooks.gif)
 
 ### Step 5. Configure your OFN instance
-Most of the configuration of the OFN will be done through use of the `application.yml` file. This is the same file used to configure the language and currency information.
+Most of the configuration of the OFN will be done through use of the dotenv files. Which file you use depends on your Rails environment (development, staging, production).
 
 To use the OFN with Stripe, you will need a `client_id` (from Step 3), a webhook `Signing Secret` (from step 4) the `Publishable key` and `Secret key`. The last two can be found by going to your Stripe Dashboard, navigating to `Developers` from the side menu and clicking on `API keys`. API keys can be either `test` keys or `live` keys. You can make your `test` keys visible by clicking the 'Viewing test data' switch, the last item in the side menu. For staging you will need these, while in production you need the `live` ones.
 
 ![](https://github.com/openfoodfoundation/openfoodnetwork/wiki/stripe_keys.gif)
 
-You can then use the values you have just looked up to set the following values in the `config/application.yml` file on your OFN server. Please note that if you are using a development `client_id`, then you must use `test` API keys. If you are using a production `client_id` you must use `live` API keys.
+You can then use the values you have just looked up to set the following values in the `.env` file on your OFN server. In development, use the `.env.development.local` file instead. And please note that if you are using a development `client_id`, then you must use `test` API keys. If you are using a production `client_id` you must use `live` API keys.
 
 ````yml
-STRIPE_CLIENT_ID: "ca_xxx" # This can be a development ID or a production ID
-STRIPE_INSTANCE_SECRET_KEY: "sk_test_xxx" # This can be a test key or a live key
-STRIPE_INSTANCE_PUBLISHABLE_KEY: "pk_test_xxx" # This can be a test key or a live key
-STRIPE_ENDPOINT_SECRET: "whsec_xxx"
+STRIPE_CLIENT_ID="ca_xxx" # This can be a development ID or a production ID
+STRIPE_INSTANCE_SECRET_KEY="sk_test_xxx" # This can be a test key or a live key
+STRIPE_INSTANCE_PUBLISHABLE_KEY="pk_test_xxx" # This can be a test key or a live key
+STRIPE_ENDPOINT_SECRET="whsec_xxx"
 ````
 
-Although changing the `config/application.yml` file directly on a staging server
+Although changing the `.env` file directly on a staging server
 makes it easier to test the integration is set up correctly, make sure you **edit
 your instance's secret file with the appropriate values and provision the server.**
 
@@ -92,7 +92,7 @@ How this is done may vary depending on the server, but it will be necessary to e
 ### Step 7. Verify your Stripe configuration
 You can check that the configuration settings you have just entered are valid from the super-admin configuration section. Log in as a super admin user, navigate to 'Configuration' and select 'Stripe Connect' (probably somewhere down near the bottom). If your settings are valid, you should see a green box that says your Stripe Connect status is 'OK'.
 
-If you see an error message instead, your configuration is not valid. You may not have restarted your server properly, or you may have entered invalid information into your `application.yml`.
+If you see an error message instead, your configuration is not valid. You may not have restarted your server properly, or you may have entered invalid information into your `.env` file.
 
 ### Step 8. Enable Stripe Connect
 There is a feature toggle that enabled/disables Stripe across your whole OFN instance. Stripe is disabled by default, so you will need to enable it if you want to use it. You can do this from the same page used in Step 7. Simply check the box that says 'Enable shops to accept payments using Stripe Connect?' in the top section of the 'Stripe Connect' configuration interface. You can always disable Stripe again at any point in time, and Stripe will no longer be available as a payment method.
