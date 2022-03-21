@@ -83,7 +83,7 @@ So, Luis will make sure Maikel takes over as soon as the release is published. N
 
 In the same manner, the release is sanity tested on a scheduled basis by the following testers:
 
-* Lynne
+* Konrad
 * Filipe
 * Rachel
 
