@@ -41,7 +41,7 @@ You can add as many actors as you want to activate them the feature.
 </div>
 
 ##### Enable a feature for a group
-You can know enable a feature to a group of users. Simply as hell: just select the group and add it.
+You can now enable a feature to a group of users. Simply select the group and add it.
 <div>
 <img src="https://user-images.githubusercontent.com/296452/114878164-3fa68b80-9e00-11eb-8950-3fd26028f49d.gif" />
 <div>
