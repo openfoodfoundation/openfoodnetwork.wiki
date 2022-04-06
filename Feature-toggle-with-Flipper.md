@@ -6,7 +6,7 @@ Flipper is our tool to manage feature toggling inside OFN application.
 The purpose of this document is to present the tool, its functionalities and how to use it.
 
 ### Definitions
-* **Feature**: A feature is a new behavior inside our application that is not totally released to all users (for many reasons to know more about the power of Feature Toggle concept and why it's powerful see: https://github.com/openfoodfoundation/openfoodnetwork/wiki/Feature-toggles). It is defined inside the OFN application. Creating feature inside Flipper UI can be seen as _link a feature that exists inside OFN application to Flipper UI in order to configure it_. View the list of features [here](#list-of-features-that-can-be-configured-within-the-flipper-user-interface).
+* **Feature**: A feature is a new behavior inside our application that is not totally released to all users (for many reasons to know more about the power of Feature Toggle concept and why it's powerful see: [[Feature toggles]]). It is defined inside the OFN application. Creating feature inside Flipper UI can be seen as _link a feature that exists inside OFN application to Flipper UI in order to configure it_. View the list of features [here](#list-of-features-that-can-be-configured-within-the-flipper-user-interface).
 
 * **Group**: A group is defined inside the OFN application: it is strictly linked to our code base. This can be seen as certain set of user that can share same characteristics. You can activate a feature to a group inside the Flipper UI. View the list of groups [here](#list-of-groups-that-can-be-assigned-to-a-feature).
 
