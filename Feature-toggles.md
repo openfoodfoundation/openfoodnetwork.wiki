@@ -50,3 +50,6 @@ However, having them on by default on staging messes with manual release testing
 To avoid leaving them on by mistake when manually testing a toggle, we'll explore how to automate clearing out enabled toggles possibly at deploy-time.                                                                                                                                                                                         
                         
 The question about using feature toggles with guest users remains unanswered. Since there's no user record, there's nothing we can check.
+
+# Using Flipper for Admin control of Feature Toggles
+https://github.com/openfoodfoundation/openfoodnetwork/wiki/Feature-toggle-with-Flipper
