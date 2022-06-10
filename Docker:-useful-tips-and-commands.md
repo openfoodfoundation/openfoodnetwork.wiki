@@ -1,4 +1,4 @@
-After [settings up your docker environment](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/DOCKER.md) you need to know how to go about doing things, here's some help.
+After [setting up your docker environment](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/DOCKER.md) you need to know how to go about doing things, here's some help.
 
 ### Tips
 If you dont want to run docker as root:
