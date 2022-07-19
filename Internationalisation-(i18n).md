@@ -9,15 +9,13 @@ The next section explains in more details how the translations in Transifex make
 
 ## Transifex and Github integration
 
-Our code is on Github and that is where our source locale `en` is maintained. To enable people to translate it easily via Transifex, we need to feed it into Transifex and then get the translations back into Github again. Here is the story of the current process. Our main actors are Github, Transifex and our Continuous Integration (CI) server.
+Our code is on Github and that is where our source locale `en` is maintained. To enable people to translate it easily via Transifex, we need to feed it into Transifex and then get the translations back into Github again.
 
 Quite regularly, a developer changes some code that involves changing text. Text is changed in the file `config/locales/en.yml`. Once that change has made it into our production code, the master branch on Github, it needs translating into all the other languages. Transifex is configured to check [en.yml on Github](https://raw.githubusercontent.com/openfoodfoundation/openfoodnetwork/master/config/locales/en.yml) every day and make any changes available for translation.
 
-Translators may notice that their language is not 100% translated due to changes of the source file. Then they translate and once a language reaches 100% again, Transifex notifies our CI server.
+Translators may notice that their language is not 100% translated due to changes of the source file. Some translations can be done automatically by Transifex but it's good to review all new translations on a weekly basis.
 
-Our CI server is running [txgh](https://github.com/openfoodfoundation/txgh/blob/ofn/README.ofn.md) to listen to Transifex. When a translation reaches 100%, it will download it from Transifex and push it to Github on the "transifex" branch. It will create the branch if it doesn't exist. It also opens a pull request so that we can easily merge the changes into master for the next [[release|Releasing#how-to-make-a-release-spiral_notepad-white_check_mark]].
-
-Please note that once a translation reached 100%, Transifex doesn't notify our CI server about any further changes. You can trigger another notification by reviewing the translation to 100%. Any updates after the review have to be downloaded and committed manually.
+Every week, usually on a Thursday, we prepare a new release and update all translations which are currently included in our Open Food Network code. If you started a new language and want it to be available, you first need to create a pull request in Github to add your language to the code. Once it's added, it will be updated with each release.
 
 ## Transifex client
 
@@ -35,6 +33,17 @@ You can then download all translations with one command:
 ```sh
 # cd openfoodnetwork
 tx pull --force
+```
+
+If you want to add a new language to Open Food Network which is already in Transifex, you need to specify the name on the command line:
+
+```sh
+# For example, to add the Russian language (if it wasn't there already):
+tx pull -l ru
+
+# Then you can commit it to your code:
+git add config/locales/ru.yml
+git commit --message "Add Russian locale"
 ```
 
 ## Development
