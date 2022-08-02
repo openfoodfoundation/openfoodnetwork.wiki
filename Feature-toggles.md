@@ -13,9 +13,9 @@ Period
 
 As with everything in our community, if you notice this list is out of date, please update it :)
 
-- [Split Checkout](https://github.com/openfoodfoundation/openfoodnetwork/issues/7406): 'split_checkout' (can be enabled per user)
-- [Reports via the API](https://github.com/openfoodfoundation/openfoodnetwork/pull/9032): 'api_reports' (can only be enabled over the whole instance)
-- [V1 API Endpoint](https://github.com/openfoodfoundation/openfoodnetwork/issues/8787): 'api_v1' (can be enabled per user)
+- [Split Checkout](https://github.com/openfoodfoundation/openfoodnetwork/issues/7406): `split_checkout` (can be enabled per user)
+- [Reports via the API](https://github.com/openfoodfoundation/openfoodnetwork/pull/9032): `api_reports` (can only be enabled over the whole instance)
+- [V1 API Endpoint](https://github.com/openfoodfoundation/openfoodnetwork/issues/8787): `api_v1` (can be enabled per user)
 
 ## Other useful bits
 
