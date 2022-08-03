@@ -8,7 +8,7 @@ Being logged in to OFN also means that you can make API v0 requests (or the fron
 #### API v0 Authentication via API Key
 For API v0 endpoints that require auth, we check the request's `X-Spree-Token` header. Each user record in the database has an associated API key in the `spree_api_key` field. If the token passed in the header matches a user's key, we authenticate the request as coming from that user.
 
-A user who has permissions to edit users on the instance (a superadmin) is able to view API keys for all users on the admin/users/edit page. Alternatively, a user can contact the instance manager of the corresponding instance to be granted an API key. The best way to do this is via our Slack. 
+A user who has permissions to edit users on the instance (a superadmin) is able to view API keys for all users on the admin/users/edit page. Alternatively, a user can contact the instance manager of the corresponding instance to be granted an API key. The best way to do this is via our Slack. It is also possible to find the API for a user while logged in by viewing page source.
 
 Some API v0 endpoints do not require any auth. If a request is made to an endpoint without an API key, we create a new `Spree::User` (but don't persist it) with no authorization roles attached to it and use that as the `current_api_user`. If the endpoint requires auth, the request will fail, otherwise it returns the requested data.
 
