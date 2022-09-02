@@ -56,10 +56,7 @@ You can fully disable a feature by simply clicking the "Disable" green button. I
 ### List of features that can be configured within the Flipper user interface
 As a feature is strongly linked to a concept that exists inside the codebase, notice that you must create/configure it inside the Flipper UI only feature that is actually existing inside the OFN application. 
 
-List of available features:
-
- - `api_v1`: to enable the API V1 endpoints
- - `split_checkout`: to enable the new checkout, aka. the split checkout
+List of available features can be found here: https://github.com/openfoodfoundation/openfoodnetwork/wiki/Feature-toggles
 
 
 ##### Past feature
