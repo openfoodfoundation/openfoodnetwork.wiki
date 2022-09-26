@@ -60,6 +60,7 @@
 * [[Authentication]]
 * [[Integration & API|https://github.com/openfoodfoundation/openfoodnetwork/wiki/Integration-&-API]]
 * [[Data migration]]
+* [[Data model diagram (ERD)]]
 
 **Instance-specific configuration**
 * [[Locale and sample data]]
