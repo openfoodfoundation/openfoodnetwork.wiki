@@ -1,4 +1,4 @@
-Feb 2018: If you just need to have loaded some sample data, run `bundle exec rake openfoodnetwork:dev:load_sample_data` and it will do the trick, otherwise continue reading, please.
+If you just need to have some sample data, run `bundle exec rake ofn:sample_data` and it will do the trick, otherwise continue reading, please.
 
 # Data importation
 
