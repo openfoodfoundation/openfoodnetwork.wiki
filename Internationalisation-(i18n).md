@@ -21,7 +21,7 @@ Every week, usually on a Thursday, we prepare a new release and update all trans
 
 ## Transifex client
 
-The Transifex client is a command line tool that helps with manually downloading translations. Follow the [documentation](https://developers.transifex.com/docs/cli) or [readme](https://github.com/transifex/transifex-client) to install it. It then needs a configuration file to authenticate to the API. 
+The Transifex client is a command line tool that helps with manually downloading translations. Follow the  [readme](https://github.com/transifex/cli) to install it. It then needs a configuration file to authenticate to the API. 
 Once you have an account connected to the project (see above), obtain a [Transifex API key](https://www.transifex.com/user/settings/api/) and place the following in `$HOME/.transifexrc`:
 
 ```
