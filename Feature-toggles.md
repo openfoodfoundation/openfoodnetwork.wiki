@@ -16,7 +16,6 @@ As with everything in our community, if you notice this list is out of date, ple
 - [Split Checkout](https://github.com/openfoodfoundation/openfoodnetwork/issues/7406): `split_checkout` (can be enabled per user)
 - [Reports via the API](https://github.com/openfoodfoundation/openfoodnetwork/pull/9032): `api_reports` (can only be enabled over the whole instance)
 - [V1 API Endpoint](https://github.com/openfoodfoundation/openfoodnetwork/issues/8787): `api_v1` (can be enabled per user)
-- [Reports: Inverting logic from "Columns to hide" to "Columns to show"](https://github.com/openfoodfoundation/openfoodnetwork/pull/9191): `report_inverse_columns_logic` (can be enabled per user)
 - [DFC provider for products](https://github.com/openfoodfoundation/openfoodnetwork/issues/9170): `dfc_provider`
 
 ## Other useful bits
