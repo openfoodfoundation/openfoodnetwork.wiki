@@ -1,156 +1,76 @@
 ## Intro
-This guide will help you set up a development environment for OFN on Ubuntu (tested with Ubuntu 18, 19 and 20).
+This guide will help you set up a development environment for OFN on Ubuntu 22.04 LTS or Ubuntu 20.04 LTS.
 
-## Step 1. Install supporting packages
+## Step 1. Install Ruby, Node.js, Yarn, and rbenv
+This section is based on instructions [here (22.04)](https://gorails.com/setup/ubuntu/22.04) and [here (20.04)](https://gorails.com/setup/ubuntu/20.04). Those instructions include a section on configuring git. That is optional, but may be useful to you. Rails does not need to be installed now. It is installed by a setup script in a later step.
 
-```bash
-# In all supported versions
-sudo apt-get install \
-  build-essential \
-  curl \
-  git \
-  git-core \
-  libcurl4-openssl-dev \
-  libffi-dev \
-  libpq-dev \
-  libreadline-dev \
-  libssl-dev \
-  libxml2-dev \
-  libxslt1-dev \
-  libyaml-dev \
-  nodejs \
-  postgresql-common \
-  yarn \
-  zlib1g-dev \
-  redis-server
+The version of Ruby used in OFN is [shown here](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/.ruby-version). At the time of writing it is 3.0.3. If it has changed, the commands below starting with `rbenv` will need to be adjusted ([and this guide updated](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/CONTRIBUTING.md)).
 
-ubuntu_version=$(lsb_release -a 2> /dev/null | grep Release | cut -f2 | cut -d. -f1)
+	sudo apt install curl
+	curl -sL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+	curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+	echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+	sudo apt update
+	sudo apt install git-core zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev nodejs yarn
+	   
+	cd
+	git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+	echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+	echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+	exec $SHELL
+	   
+	git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
+	echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
+	exec $SHELL
+	   
+	rbenv install 3.0.3
+	rbenv global 3.0.3
+	gem install bundler
+	rbenv rehash
 
-if [ $ubuntu_version -ge 20 ] ; then
-  sudo sh -c "
-  add-apt-repository 'deb http://apt.postgresql.org/pub/repos/apt/ focal-pgdg main'
-  apt-get update
-  wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
-  "
-fi
+## Step 2. Install PostgreSQL and Redis
+This will install PostgreSQL, the database that OFN uses, and Redis, which is used for caching. It also installs a supporting library for PostgreSQL.
 
-if [ $ubuntu_version -ge 18 ] ; then
-  sudo apt install postgresql-10 postgresql-client-10 software-properties-common
-else 
-  sudo apt install postgresql-9.5 postgresql-client-9.5 python-software-properties 
-fi
+	sudo apt install postgresql redis-server libpq-dev
+	   
+## Step 3. Clone the OFN codebase and set it up
+As per the [Getting Started](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/GETTING_STARTED.md) document, fork the OFN repo then enter the following to clone it and set up the database superuser.
 
-sudo systemctl start postgresql.service # start right now
-sudo systemctl enable postgresql.service # start at every boot
-```
+	cd
+	git clone https://github.com/YOUR_GITHUB_USERNAME_HERE/openfoodnetwork
+	cd openfoodnetwork
+	git remote add upstream https://github.com/openfoodfoundation/openfoodnetwork
+	git fetch upstream master
+	sudo -u postgres psql -c "CREATE USER ofn WITH SUPERUSER CREATEDB PASSWORD 'f00d'"
 
-## Step 2. Configure git
-```bash
-git config --global color.ui true
-git config --global user.name "YOUR NAME"
-git config --global user.email "YOUR@EMAIL.com"
-# That might be set that later at a repository level, without the --global flag, after entering its cloned directory
-# or take that as option for all projects by running the following command as is.
-# git config --global pull.rebase false
-```
+## Step 4. Run the setup script and final steps
 
-## Step 3. Install Ruby (using rbenv)
+The next step is to run the setup script. This currently gives some error messages about missing dependencies, however these do not prevent you starting the dev server. If they bother you, you can avoid them with:
 
-Then you can follow the instructions from https://gorails.com/setup/ubuntu/14.04
+	yarn add @babel/core
+	yarn add @hotwired/stimulus
+	yarn add @babel/plugin-transform-runtime
 
-```bash
-cd
-git clone git://github.com/sstephenson/rbenv.git .rbenv
-echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
-echo 'eval "$(rbenv init -)"' >> ~/.bashrc
-exec $SHELL
+Then run the setup script
 
-git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
-echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
-exec $SHELL
+	script/setup
 
-git clone https://github.com/sstephenson/rbenv-gem-rehash.git ~/.rbenv/plugins/rbenv-gem-rehash
+This does not install foreman, which is used to start the dev server. Install it with
 
-rbenv install 2.7.3
-rbenv global 2.7.3
-ruby -v
-```
+	gem install foreman
 
-## Step 4. Installing node 
+Node.js needs an option to be set to tell it to use an older SSL provider, otherwise `foreman start` will throw a load of errors and then exit.
 
-### Ubuntu Package
+	echo 'export NODE_OPTIONS=--openssl-legacy-provider' >> ~/.bashrc
+	exec $SHELL
 
-Previous steps already took care of that if needed, but this can be specifically treated though 
-```sh
-# make sure that there is some node available or install it through apt
-which node >/dev/null || sudo apt install nodejs
-```
+Exit your shell and reopen it for the setting to take effect. You can then run the dev server with
 
-### Using Nodenv
+	foreman start
 
-[Nodenv](https://github.com/nodenv/nodenv) allows to install miscellaneous versions of Node on the same system and easily switch between version to match dependencies of different projects on the same system. Note that it is optional to use it, as long as the system provides a compatible Node version.
+## Step 5. Install Chromium and driver
 
-> Beware that Ubuntu also allows you to `apt install nodeenv` (*nod**ee**nv* with two *e*), which is yet an other environment versioning tool.
-```sh
-git clone https://github.com/nodenv/nodenv ~/.nodenv --depth 1
-(cd ~/.nodenv && src/configure && make -C src)
-echo 'export PATH="$HOME/.nodenv/bin:$PATH"' >> ~/.bashrc
-echo 'eval "$(nodenv init -)"' >> ~/.bashrc
-export PATH="$HOME/.nodenv/bin:$PATH"
-eval "$(nodenv init -)"
-git clone https://github.com/nodenv/node-build.git "$(nodenv root)/plugins/node-build" --depth 1
-nodenv install 5.12.0
-```
+Chrome or Chromium is used for UI testing. This is automated using a driver. Install them with
 
-## Step 5. Install gems
-If you don't ever use docs for gems, you can disable installation of documentation with:
-
-```bash
-echo "gem: --no-document" >> ~/.gemrc
-```
-
-Now we can install some supporting gems:
-
-```bash
-gem install bundler:2.1.4
-```
-
-## Step 6. Install Chrome (for Capybara/Selenium testing) if required
-**Oct 2019**: Newer installations of Ubuntu might come with Chromium installed via snap. As a result you may need to install Google Chrome and the Chrome Driver. *If your tests run correctly without these steps, you may ignore them*.
-
-If you encounter an error such as `Failure/Error: Capybara::Selenium::Driver .new(app, browser: :chrome, options: options) .tap { |driver| driver.browser.download_path = DownloadsHelper.path.to_s } NoMethodError: undefined method `strip' for nil:NilClass`, follow the next section.
-
-Note that once bundler installed, it should now be possible to run `bundle install && yarn install` to install all gems and Javascipt dependencies in the directory of cloned repository.
-
-## Install a compatible browser to run tests
-
-### Install Chromium
-
-Chromium is the FLOSS alternative of the non-FLOSS Chrome browser.
-```sh
-sudo apt install -y chromium-chromedriver 
-```
-
-### Install Google Chrome
-
-```bash
-sudo sh -c"
-  curl -sS -o - https://dl-ssl.google.com/linux/linux_signing_key.pub | apt-key add
-  add-apt-repository "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main"
-  apt update -y
-  apt install -y google-chrome-stable
-"
-```
-
-### Install Chrome Driver
-
-```bash
-# Consider running these command in $XDG_DATA_HOME/bin which by default is ~/.local/bin
-wget https://chromedriver.storage.googleapis.com/90.0.4430.24/chromedriver_linux64.zip
- && unzip chromedriver_linux64.zip
- && rm chromedriver_linux64.zip
-```
-
-# Related resources
-
-- https://github.com/openfoodfoundation/openfoodnetwork/issues/7521
+	sudo apt install -y chromium-browser
+	sudo apt install -y chromium-chromedriver
