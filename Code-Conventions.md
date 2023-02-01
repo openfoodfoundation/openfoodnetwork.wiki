@@ -49,6 +49,14 @@ For example, when asserting text that is translatable, use plain text instead of
 Bad:
 ```
 expect(json_response['errors']).to eq I18n.t('admin.order_cycles.bulk_update.no_data')`
+
+# Does not catch typos in translation values, especially when including variables.
+# Example: "Welcome #{user.name}" is wrong while "Welcome %{user.name}" is right.
+#
+# Does not catch duplicate translation keys in the locale. If you accidentally define
+# a key twice in a YAML file then only the second one is applied. If you wanted the
+# first translation defined in the file then the test passes while the app prints the
+# wrong text.
 ```
 
 Good:
@@ -57,6 +65,10 @@ expect(json_response['errors']).to eq "Hm, something went wrong. No order cycle 
 ```
 
 This format is much easier to read. It's also more likely to find typos and bugs this way.
+You still need to update a spec when changing the text but that is a user-facing change.
+In return, you don't need to update the spec when you move or rename translation keys.
+
+[Read more about the discussion](https://community.openfoodnetwork.org/t/convention-decision-to-i18n-or-not-to-i18n-in-spec-assertions/1432)
 
 # Performance
 
