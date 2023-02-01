@@ -14,6 +14,28 @@ Otherwise, check our existing tests: https://github.com/openfoodfoundation/openf
 To run tests : 
 `yarn jest`
 
+Test that include translation :
+
+You can mock `I18n` object with the code below : 
+
+```javascript 
+
+beforeEach(() => {
+  // Add a mock I18n object to
+  const mockedT = jest.fn()
+  mockedT.mockImplementation((string) => (string))
+
+  global.I18n =  {
+    t: mockedT
+  }
+})
+
+afterEach(() => {
+  delete global.I18n
+})
+``` 
+Note that call to `I18n` needs to made inside the controller. 
+
 # StimulusReflex
 Documentation : https://docs.stimulusreflex.com/ 
 
