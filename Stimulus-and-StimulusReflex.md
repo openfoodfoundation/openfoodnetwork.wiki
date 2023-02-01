@@ -1,4 +1,4 @@
-OpenFoodNework is in the process of moving away from AngularJS, and move to using Stimulus and Stimulus reflex to keep highly interactive pages.
+OpenFoodNetwork is in the process of moving away from AngularJS, and move to using Stimulus and Stimulus reflex to keep highly interactive pages.
 
 # Stimulus:
  - handbook : https://stimulus.hotwired.dev/handbook/introduction
