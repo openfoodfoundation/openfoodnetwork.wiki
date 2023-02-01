@@ -42,14 +42,21 @@ For positioning use % values, not viewport-units (vh, etc) (viewport-units are n
 ### Prefer `to have_not` as a feature matcher style (instead of `to_not have`)
 Reference: Capybara finders section of [this blog post](https://blog.codeship.com/faster-rails-tests/) for more details.
 
-### Always use I18n.t in spec assertions
-In specs, when asserting text that is translatable, always assert with a call to I18n.t, never use the translated string in english.
+### Prefer plain text over method calls in expected values
 
-Bad
-`expect(json_response['errors']).to eq "Hm, something went wrong. No order cycle data found."`
+For example, when asserting text that is translatable, use plain text instead of the `I18n.t` call.
 
-Good
-`expect(json_response['errors']).to eq I18n.t('admin.order_cycles.bulk_update.no_data')`
+Bad:
+```
+expect(json_response['errors']).to eq I18n.t('admin.order_cycles.bulk_update.no_data')`
+```
+
+Good:
+```rb
+expect(json_response['errors']).to eq "Hm, something went wrong. No order cycle data found."
+```
+
+This format is much easier to read. It's also more likely to find typos and bugs this way.
 
 # Performance
 
