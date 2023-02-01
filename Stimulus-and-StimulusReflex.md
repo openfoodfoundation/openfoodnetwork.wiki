@@ -1,0 +1,29 @@
+OpenFoodNework is in the process of moving away from AngularJS, and move to using Stimulus and Stimulus reflex to keep highly interactive pages.
+
+# Stimulus:
+ - handbook : https://stimulus.hotwired.dev/handbook/introduction
+ - documentation: https://docs.stimulusreflex.com/
+
+Our stimulus controllers live here : https://github.com/openfoodfoundation/openfoodnetwork/tree/master/app/webpacker/controllers
+
+## Testing
+The documentation doesn't really cover testing, but this a good place to start: https://shime.sh/til/testing-stimulus
+
+Otherwise, check our existing tests: https://github.com/openfoodfoundation/openfoodnetwork/tree/master/spec/javascripts/stimulus 
+
+To run tests : 
+`yarn jest`
+
+# StimulusReflex
+Documentation : https://docs.stimulusreflex.com/ 
+
+Same as for Stimulus, StimulusReflex javascript controllers live here : https://github.com/openfoodfoundation/openfoodnetwork/tree/master/app/webpacker/controllers
+
+And here is an example : https://github.com/openfoodfoundation/openfoodnetwork/blob/master/app/webpacker/controllers/example_controller.js
+
+Rails controller live here : https://github.com/openfoodfoundation/openfoodnetwork/tree/master/app/reflexes
+
+And here is an example: https://github.com/openfoodfoundation/openfoodnetwork/blob/master/app/reflexes/example_reflex.rb
+
+## Testing 
+Again there isn't much information about testing, but at least there are some docs (WIP): https://docs.stimulusreflex.com/appendices/testing
