@@ -112,15 +112,25 @@ OFN will require a specific version of Ruby. The ruby version required is stored
 
 If you are still getting openssl issues here despite installing rvm with autolibs enabled, see the troubleshooting section below.
 
-## Step 7. Verify environment
+## Step 7. Installing the required version of Node
+It's recommended to use [Nodenv](https://github.com/nodenv/nodenv) to manage the Node version, based on the `.node-version` file.
+
+Use the [installation instructions in the readme](https://github.com/nodenv/nodenv#installation), ensuring you follow all steps.
+
+Once installed, you can install the current version:
+
+    $ nodenv install
+
+## Step 8. Verify environment
 
 Run each of the following just to check that you get sensible numbers out of each of them:
 
     $ git --version
     $ rvm -v
     $ ruby -v
+    $ node -v
 
-## Step 8: Installing And Setting up Postgres
+## Step 9: Installing And Setting up Postgres
 We now have ruby and rails installed, but we still require postgres, which can be installed with Homebrew:
 
     $ brew update
@@ -134,7 +144,7 @@ Postgres can be stopped with: `$ brew services stop postgresql` but don't do thi
 
 If, for some reason, this doesn't work for you, see how to manage postgres with lunchy at the troubleshooting section at the bottom of this page.
 
-## Step 9. Adding OFN users (roles) to postgres
+## Step 10. Adding OFN users (roles) to postgres
 Postgres should have been set up with your current user as the default postgres admin user, meaning that you should be able to set up new postgres users directly in the command prompt. YOU MAY NEED TO RESTART TERMINAL HERE. You are good to go if: 
 
     $ which createuser
@@ -153,7 +163,7 @@ Next add the development and test databases (open_food_network_dev and open_food
     $ createdb open_food_network_dev --owner=ofn
     $ createdb open_food_network_test --owner=ofn
 
-## Step 10. Redis
+## Step 11. Redis
 
 Now, we need to install Redis for Sidekiq to store background jobs. You can do so with:
 
@@ -166,7 +176,7 @@ Like we did with postgres, you should be able to start the redis server with lau
     $ brew services start redis
 
 
-## Step 10. Other things you should install
+## Step 12. Other things you should install
 
 Headless Chrome: make sure Google Chrome is installed so that you can run feature tests.
 
@@ -179,7 +189,7 @@ Karma: a test runner for pure javascript (which we use to test our AngularJS)
 
 [Karma Guide](https://github.com/openfoodfoundation/openfoodnetwork/wiki/Karma)
 
-## Step 11. Done
+## Step 13. Done
 Now you are ready to follow the [GETTING STARTED guide](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/GETTING_STARTED.md)
 
 # Troubleshooting
