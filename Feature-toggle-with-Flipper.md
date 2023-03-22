@@ -14,15 +14,7 @@ The purpose of this document is to present the tool, its functionalities and how
 
 ### How to configure Flipper?
 
-#### Create a feature inside Flipper UI
-The UI is enabled for the admin users, and can be seen at this url: `/admin/feature-toggle`.
-If this is the first time you access to this UI, no feature is present. You can then add a feature (see [List of Features](#list-of-features-that-can-be-configured-within-the-flipper-user-interface) in this document to know which features you can add) by clicking the 'Add Feature' blue button. Enter its name (NB: name must be strictly the same, case sensitive).
-
-<div >
-  <img src="https://user-images.githubusercontent.com/296452/114878834-ee4acc00-9e00-11eb-9b27-bca3c4369911.png">
-</span>
-
-Once you've created this feature inside the Flipper UI, it is linked from an already existing feature inside the OFN application (based on its name) and can be configured inside Flipper UI.
+The UI is enabled for admin users and can be seen at this URL: `/admin/feature-toggle`.
 
 #### Configure toggling policies for a feature
 
@@ -33,7 +25,7 @@ _NB_: this document doesn't address the configuration by percentage, which is po
 ##### Enable a feature for an actor
 It is possible to enable a feature for one (or many) actor inside the Flipper UI. 
 
-An actor is linked to a user by its `flipper id`: knowing the `id` of the user inside the database, the `flipper id` is therefor `Spree::User;[ID]` (for example `Spree::User;1`). To activate a feature to a specify user, simply add an actor by entering in the field its `flipper id`.
+An actor is linked to a user by its `flipper id`: knowing the `id` of the user inside the database, the `flipper id` is therefore `Spree::User;[ID]` (for example `Spree::User;1`). To activate a feature to a specific user, simply add an actor by entering in the field its `flipper id`.
 
 You can add as many actors as you want to activate them the feature.
 <div>
@@ -52,15 +44,6 @@ You can fully enable a feature by simply clicking the "Fully Enable" green butto
 ##### Fully disable a feature
 You can fully disable a feature by simply clicking the "Disable" green button. It reset the previous configurations (actor, group) you've made.
 
-
-### List of features that can be configured within the Flipper user interface
-As a feature is strongly linked to a concept that exists inside the codebase, notice that you must create/configure it inside the Flipper UI only feature that is actually existing inside the OFN application. 
-
-List of available features can be found here: https://github.com/openfoodfoundation/openfoodnetwork/wiki/Feature-toggles
-
-
-##### Past feature
- - `unit_price`: roll out
 
 ### List of groups that can be assigned to a feature
 * `admins`: all the users that are admin (ie. have access to the admin backoffice)
