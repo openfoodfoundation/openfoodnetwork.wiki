@@ -9,15 +9,6 @@ Period
 
 [Wiki on using Feature Toggles in OFN](https://github.com/openfoodfoundation/openfoodnetwork/wiki/Feature-toggle-with-Flipper)
 
-## Current Active Feature Toggles
-
-As with everything in our community, if you notice this list is out of date, please update it :)
-
-- [Split Checkout](https://github.com/openfoodfoundation/openfoodnetwork/issues/7406): `split_checkout` (can be enabled per user)
-- [Reports via the API](https://github.com/openfoodfoundation/openfoodnetwork/pull/9032): `api_reports` (can only be enabled over the whole instance)
-- [V1 API Endpoint](https://github.com/openfoodfoundation/openfoodnetwork/issues/8787): `api_v1` (can be enabled per user)
-- [DFC provider for products](https://github.com/openfoodfoundation/openfoodnetwork/issues/9170): `dfc_provider`
-
 ## Other useful bits
 
 Notes of the retro we did on 2021-03-29 about the use of toggles while implementing [Unit Prices](https://github.com/openfoodfoundation/openfoodnetwork/issues/6449).
