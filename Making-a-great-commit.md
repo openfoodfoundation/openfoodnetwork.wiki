@@ -22,4 +22,5 @@ The ability to run the test suite at any point is very useful when bisecting and
 * under no circumstances contain detail only intelligible to the original programmer (eg. `Emergency save`, or `Debug enterprise controller`, or `Tidy up`)
 
 ## Examples of great commits
-TODO
+
+* [Notify only about slow reports](https://github.com/openfoodfoundation/openfoodnetwork/pull/10732/commits/1561d33e5b6578d3da8d83aac38a80da5630fcbb)
