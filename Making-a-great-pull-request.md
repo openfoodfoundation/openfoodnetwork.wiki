@@ -40,3 +40,7 @@ We also run automated checks of code quality using CodeClimate, we currently use
 ### Be prepared to accept constructive criticism
 It is possible that your PR will not be accepted on the first attempt. People think in different ways and a reviewer will often pick up on something that you might have missed. Don't take this the wrong way, any suggestions made or questions asked are done so in the interests of maintaining the quality and usability of the codebase. We understand that making changes (especially repeatedly) can be frustrating at times, and you should feel comfortable defending any decisions you have made, but please keep any discussions civil and respectful.
 
+### Examples of good pull requests
+
+* [Notify about completed report with download link via email](https://github.com/openfoodfoundation/openfoodnetwork/pull/10732)
+#10732
