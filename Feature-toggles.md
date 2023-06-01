@@ -30,6 +30,7 @@ _NB_: this document doesn't address the configuration by percentage, which is po
 It is possible to enable a feature for one (or many) actor inside the Flipper UI. 
 
 An actor is linked to a user by its `flipper id`: knowing the `id` of the user inside the database, the `flipper id` is therefore `Spree::User;[ID]` (for example `Spree::User;1`). To activate a feature to a specific user, simply add an actor by entering in the field its `flipper id`.
+(Find a user in the admin interface, click edit and view the URL to find their user ID).
 
 You can add as many actors as you want to activate them the feature.
 <div>
