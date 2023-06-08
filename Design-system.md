@@ -15,13 +15,13 @@ Source: https://github.com/dacook/openfoodnetwork/blob/buu-table-styles/app/webp
 ## Color groups
 These colors follow the same palette, just different tone
 
-| name  | html code  |
+| name  | html code  | Should be primarily used for |
 |---|---|
-| Sherpa Blue |  ![#004E5B](https://place-hold.it/30x30/004E5B?text=) |
-| Teal (Allports) | ![#008397](https://place-hold.it/30x30/008397?text=)  |
+| Sherpa Blue |  ![#004E5B](https://place-hold.it/30x30/004E5B?text=) | Visited links, table headers |
+| Teal (Allports) | ![#008397](https://place-hold.it/30x30/008397?text=)  | Buttons, links |
 
 | name  | html code  |
 |---|---|
-| Near-black (Shark) |  ![#191C1D](https://place-hold.it/30x30/191C1D?text=) |
-| Light grey (Porcelain) | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  |
-| White |  ![#ffffff](https://placehold.it/30x30/ffffff?text=) |
+| Near-black (Shark) |  ![#191C1D](https://place-hold.it/30x30/191C1D?text=) | Body text, Headers, any text that's not interactive |
+| Light grey (Porcelain) | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  | Table backgrounds, dividers (see secondary nav bottom line |
+| White |  ![#ffffff](https://placehold.it/30x30/ffffff?text=) | Body background, colored button labels |
