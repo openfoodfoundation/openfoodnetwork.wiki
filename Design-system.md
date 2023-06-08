@@ -25,3 +25,9 @@ These colors follow the same palette, just different tone
 |  ![#191C1D](https://place-hold.it/30x30/191C1D?text=) | Shark | Body text, Headers, any text that's not interactive |
 | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  | Porcelain | Table backgrounds, dividers (see secondary nav bottom line |
 |  ![#ffffff](https://placehold.it/30x30/ffffff?text=) | White | Body background, colored button labels |
+
+## Shadow styles
+| Name  | Primarily used for | Baseline color | Code snippet | 
+|---|---|---|---|
+| Main menu shadow | Main menu | Shark | box-shadow: 0px 1px 0px rgba(25, 28, 29, 0.05), 0px 2px 2px rgba(25, 28, 29, 0.07); |
+| Table cell shadow | Underline for each row of a table | Shark | box-shadow: 0px 1px 0px rgba(25, 28, 29, 0.05); |
