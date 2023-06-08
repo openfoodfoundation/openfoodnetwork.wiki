@@ -15,12 +15,12 @@ Source: https://github.com/dacook/openfoodnetwork/blob/buu-table-styles/app/webp
 ## Color groups
 These colors follow the same palette, just different tone
 
-| name  | Should be primarily used for |
+| | Name  | Should be primarily used for |
 |---|---|---|
 |  ![#004E5B](https://place-hold.it/30x30/004E5B?text=) | Sherpa Blue | Visited links, table headers |
 | ![#008397](https://place-hold.it/30x30/008397?text=)  | Teal (Allports) | Buttons, links |
 
-| name  | html code  | Should be primarily used for |
+|  | Name  | Should be primarily used for |
 |---|---|---|
 |  ![#191C1D](https://place-hold.it/30x30/191C1D?text=) | Near-black (Shark) | Body text, Headers, any text that's not interactive |
 | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  | Light grey (Porcelain) | Table backgrounds, dividers (see secondary nav bottom line |
