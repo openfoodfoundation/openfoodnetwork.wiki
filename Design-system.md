@@ -11,7 +11,7 @@
 | Near-black (Shark)  | `$near-black`  | `$color-8`  | ![#191C1D](https://place-hold.it/30x30/191C1D?text=)  |
 | Dark grey (Outer Space)   | `$dark-grey`   | `$color-9`  | ![#2E3132](https://place-hold.it/30x30/2E3132?text=)  |
 
-Source: https://github.com/dacook/openfoodnetwork/blob/buu-table-styles/app/webpacker/css/admin_v3/globals/palette.scss
+Source: https://github.com/openfoodfoundation/openfoodnetwork/blob/backoffice-ui-uplift/app/webpacker/css/admin_v3/globals/palette.scss
 
 ## Color groups
 These colors follow the same palette, just different tone
