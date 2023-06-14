@@ -52,8 +52,3 @@ In more complex tables, different types of rows can be combined and connected. T
 
 # Navigation and menus
 As a general rule, navigation and menus use Mojo as the main color.
-## Primary menu link
-|State|Screenshot|
-|Default| |
-|Current page| |
-|Hover| |
