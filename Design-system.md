@@ -30,7 +30,7 @@ These colors follow the same palette, just different tone
 | Name  | Primarily used for | Baseline color | Code snippet | 
 |---|---|---|---|
 | Main menu shadow | Main menu | Shark | box-shadow: 0px 1px 0px rgba(25, 28, 29, 0.05), 0px 2px 2px rgba(25, 28, 29, 0.07); |
-| Table cell shadow | Underline for each row of a table | Shark | box-shadow: 0px 1px 0px rgba(25, 28, 29, 0.05); |
+| Table relaxed row shadow | Underline for rows (relaxed - 56px height) of a table | Shark | box-shadow: 0px 1px 0px rgba(25, 28, 29, 0.05); |
 
 # Table styles
 ## Container
@@ -39,7 +39,9 @@ Container uses Porcelain as background, and always has 4px margins for left, rig
 Title labels use Sherpa Blue. Hover states TBD.
 Titles should always follow the alignment of the data that's displayed. Depending on the data, it could be left or right, almost never center aligned.
 ## Rows
-Rows can have different height, depending on use cases. They can be [condensed, regular or relaxed](https://pencilandpaper.io/articles/ux-pattern-analysis-enterprise-data-tables/#row-management).
-Condensed: 40px
-Regular: 48px
-Relaxed: 56px
+Rows can have different height, depending on use cases. They can be [condensed, regular or relaxed](https://pencilandpaper.io/articles/ux-pattern-analysis-enterprise-data-tables/#row-management). Depending on the type, they have different styles.
+| Style  | Height | Primarily used for | Shadow | Spacing between rows | 
+|---|---|---|---|---|
+Condensed | 40px | no shadow | Variants in product list | 2px |
+Regular | 48px | TBD | TBD | TBD |
+Relaxed | 56px | has shadow (see shadow section) | Products in product list | 4px |
