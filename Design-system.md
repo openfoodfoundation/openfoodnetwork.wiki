@@ -47,4 +47,5 @@ Regular | 48px | TBD | TBD | TBD |
 Relaxed | 56px | has shadow (see shadow section) | Products in product list | 4px |
 ## Combined rows
 In more complex tables, different types of rows can be combined and connected. The product list table is designed with relaxed rows, and each relaxed row includes condensed rows.
-![Screenshot 2023-06-14 at 11 10 31](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/bfa6aa66-dbb3-497d-9380-5fce505f42c0)
+
+![Screenshot 2023-06-14 at 11 10 31](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/357e6ee7-d286-4613-bac5-c984d5e11a76)
