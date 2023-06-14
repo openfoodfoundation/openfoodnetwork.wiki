@@ -49,3 +49,11 @@ Relaxed | 56px | has shadow (see shadow section) | Products in product list | 4p
 In more complex tables, different types of rows can be combined and connected. The product list table is designed with relaxed rows, and each relaxed row includes condensed rows.
 
 ![Screenshot 2023-06-14 at 11 10 31](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/357e6ee7-d286-4613-bac5-c984d5e11a76)
+
+# Navigation and menus
+As a general rule, navigation and menus use Mojo as the main color.
+## Primary menu link
+|State|Screenshot|
+|Default| |
+|Current page| |
+|Hover| |
