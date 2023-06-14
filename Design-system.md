@@ -1,15 +1,15 @@
 # Colors
-| name  | technical name  | html code  |
-|---|---|---|
-| White | `$color-1`  |  ![#ffffff](https://placehold.it/30x30/ffffff?text=) |
-| Green (Key Lime Pie) | `$color-2`  | ![#9fc820](https://place-hold.it/30x30/9fc820?text=)  |
-| Teal (Allports) | `$color-3`  | ![#008397](https://place-hold.it/30x30/008397?text=)  |
-| Sherpa Blue | `$color-4`  | ![#004E5B](https://place-hold.it/30x30/004E5B?text=)  |
-| Red/Orange (Mojo) | `$color-5`  | ![#c85136](https://place-hold.it/30x30/c85136?text=)  |
-| Yellow (Pizazz) | `$color-6`  | ![#ff9300](https://place-hold.it/30x30/ff9300?text=)  |
-| Light grey (Porcelain) | `$color-7`  | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  |
-| Near-black (Shark) | `$color-8`  |  ![#191C1D](https://place-hold.it/30x30/191C1D?text=) |
-| Outer Space | `$color-9`  |  ![#2E3132](https://place-hold.it/30x30/2E3132?text=) |
+| name  | technical name  | old name  | html code   |
+|---  |---  |---  |---  |
+| White   | `$white`   | `$color-1`  | ![#ffffff](https://placehold.it/30x30/ffffff?text=)   |
+| Green (Key Lime Pie)  | `$green`   | `$color-2`  | ![#9fc820](https://place-hold.it/30x30/9fc820?text=)  |
+| Teal (Allports)   | `$teal`  | `$color-3`  | ![#008397](https://place-hold.it/30x30/008397?text=)  |
+| Sherpa Blue   | `$dark-blue`   | `$color-4`  | ![#004E5B](https://place-hold.it/30x30/004E5B?text=)  |
+| Red/Orange (Mojo)   | `$red`   | `$color-5`  | ![#c85136](https://place-hold.it/30x30/c85136?text=)  |
+| Yellow (Pizazz)   | `$yellow`  | `$color-6`  | ![#ff9300](https://place-hold.it/30x30/ff9300?text=)  |
+| Light grey (Porcelain)  | `$light-grey`  | `$color-7`  | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  |
+| Near-black (Shark)  | `$near-black`  | `$color-8`  | ![#191C1D](https://place-hold.it/30x30/191C1D?text=)  |
+| Dark grey (Outer Space)   | `$dark-grey`   | `$color-9`  | ![#2E3132](https://place-hold.it/30x30/2E3132?text=)  |
 
 Source: https://github.com/dacook/openfoodnetwork/blob/buu-table-styles/app/webpacker/css/admin_v3/globals/palette.scss
 
