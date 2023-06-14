@@ -40,7 +40,7 @@ Title labels use Sherpa Blue. Hover states TBD.
 Titles should always follow the alignment of the data that's displayed. Depending on the data, it could be left or right, almost never center aligned.
 ## Rows
 Rows can have different height, depending on use cases. They can be [condensed, regular or relaxed](https://pencilandpaper.io/articles/ux-pattern-analysis-enterprise-data-tables/#row-management). Depending on the type, they have different styles.
-| Style  | Height | Primarily used for | Shadow | Spacing between rows | 
+| Type  | Height | Primarily used for | Shadow | Spacing between rows | 
 |---|---|---|---|---|
 Condensed | 40px | no shadow | Variants in product list | 2px |
 Regular | 48px | TBD | TBD | TBD |
