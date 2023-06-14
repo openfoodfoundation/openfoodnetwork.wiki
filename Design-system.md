@@ -9,6 +9,7 @@
 | Yellow (Pizazz) | `$color-6`  | ![#ff9300](https://place-hold.it/30x30/ff9300?text=)  |
 | Light grey (Porcelain) | `$color-7`  | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  |
 | Near-black (Shark) | `$color-8`  |  ![#191C1D](https://place-hold.it/30x30/191C1D?text=) |
+| Outer Space | `$color-9`  |  ![#2E3132](https://place-hold.it/30x30/2E3132?text=) |
 
 Source: https://github.com/dacook/openfoodnetwork/blob/buu-table-styles/app/webpacker/css/admin_v3/globals/palette.scss
 
@@ -24,6 +25,7 @@ These colors follow the same palette, just different tone
 |---|---|---|
 |  ![#191C1D](https://place-hold.it/30x30/191C1D?text=) | Shark | Body text, Headers, any text that's not interactive |
 | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  | Porcelain | Table backgrounds, dividers (see secondary nav bottom line, dividers between condensed rows in tables |
+| ![#2E3132](https://place-hold.it/30x30/2E3132?text=)  | Outer Space | Primary and secondary nav |
 |  ![#ffffff](https://placehold.it/30x30/ffffff?text=) | White | Body background, colored button labels |
 
 # Shadow styles
