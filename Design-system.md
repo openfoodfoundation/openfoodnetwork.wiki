@@ -24,6 +24,7 @@ These colors follow the same palette, just different tone
 | ![#004E5B](https://place-hold.it/30x30/004E5B?text=) | Sherpa Blue | Visited links, table headers |
 | ![#006878](https://place-hold.it/30x30/006878?text=) | Orient | Primary button hover |
 | ![#008397](https://place-hold.it/30x30/008397?text=)  | Allports | Buttons, links |
+| ![#D9E8EB](https://place-hold.it/30x30/D9E8EB?text=)  | Mystic | Secondary button hover |
 
 |  | Name  | Should be primarily used for |
 |---|---|---|
