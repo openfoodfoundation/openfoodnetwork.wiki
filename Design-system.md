@@ -4,13 +4,15 @@
 | White   | `$white`   | `$color-1`  | ![#ffffff](https://placehold.it/30x30/ffffff?text=)   |
 | Green (Key Lime Pie)  | `$green`   | `$color-2`  | ![#9fc820](https://place-hold.it/30x30/9fc820?text=)  |
 | Teal (Allports)   | `$teal`  | `$color-3`  | ![#008397](https://place-hold.it/30x30/008397?text=)  |
-| Orient   | `$orient`  | `$color-10`  | ![#006878](https://place-hold.it/30x30/006878?text=)  |
 | Sherpa Blue   | `$dark-blue`   | `$color-4`  | ![#004E5B](https://place-hold.it/30x30/004E5B?text=)  |
 | Red/Orange (Mojo)   | `$red`   | `$color-5`  | ![#c85136](https://place-hold.it/30x30/c85136?text=)  |
 | Yellow (Pizazz)   | `$yellow`  | `$color-6`  | ![#ff9300](https://place-hold.it/30x30/ff9300?text=)  |
 | Light grey (Porcelain)  | `$light-grey`  | `$color-7`  | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  |
 | Near-black (Shark)  | `$near-black`  | `$color-8`  | ![#191C1D](https://place-hold.it/30x30/191C1D?text=)  |
 | Dark grey (Outer Space)   | `$dark-grey`   | `$color-9`  | ![#2E3132](https://place-hold.it/30x30/2E3132?text=)  |
+| Orient   | `$orient`  | `$color-10`  | ![#006878](https://place-hold.it/30x30/006878?text=)  |
+| Mystic   | `$mystic`  | `$color-11`  | ![#D9E8EB](https://place-hold.it/30x30/D9E8EB?text=)  |
+
 
 Source: https://github.com/openfoodfoundation/openfoodnetwork/blob/backoffice-ui-uplift/app/webpacker/css/admin_v3/globals/palette.scss
 
