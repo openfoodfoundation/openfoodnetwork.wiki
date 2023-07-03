@@ -4,6 +4,7 @@
 | White   | `$white`   | `$color-1`  | ![#ffffff](https://placehold.it/30x30/ffffff?text=)   |
 | Green (Key Lime Pie)  | `$green`   | `$color-2`  | ![#9fc820](https://place-hold.it/30x30/9fc820?text=)  |
 | Teal (Allports)   | `$teal`  | `$color-3`  | ![#008397](https://place-hold.it/30x30/008397?text=)  |
+| Orient   | `$orient`  | `$color-10`  | ![#006878](https://place-hold.it/30x30/006878?text=)  |
 | Sherpa Blue   | `$dark-blue`   | `$color-4`  | ![#004E5B](https://place-hold.it/30x30/004E5B?text=)  |
 | Red/Orange (Mojo)   | `$red`   | `$color-5`  | ![#c85136](https://place-hold.it/30x30/c85136?text=)  |
 | Yellow (Pizazz)   | `$yellow`  | `$color-6`  | ![#ff9300](https://place-hold.it/30x30/ff9300?text=)  |
@@ -18,12 +19,13 @@ These colors follow the same palette, just different tone
 
 | | Name  | Should be primarily used for |
 |---|---|---|
-|  ![#004E5B](https://place-hold.it/30x30/004E5B?text=) | Sherpa Blue | Visited links, table headers |
+| ![#004E5B](https://place-hold.it/30x30/004E5B?text=) | Sherpa Blue | Visited links, table headers |
+| ![#006878](https://place-hold.it/30x30/006878?text=) | Orient | Primary button hover |
 | ![#008397](https://place-hold.it/30x30/008397?text=)  | Allports | Buttons, links |
 
 |  | Name  | Should be primarily used for |
 |---|---|---|
-|  ![#191C1D](https://place-hold.it/30x30/191C1D?text=) | Shark | Body text, Headers, any text that's not interactive |
+| ![#191C1D](https://place-hold.it/30x30/191C1D?text=) | Shark | Body text, Headers, any text that's not interactive |
 | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  | Porcelain | Table backgrounds, dividers (see secondary nav bottom line, dividers between condensed rows in tables |
 | ![#2E3132](https://place-hold.it/30x30/2E3132?text=)  | Outer Space | Primary and secondary nav |
 |  ![#ffffff](https://placehold.it/30x30/ffffff?text=) | White | Body background, colored button labels |
@@ -46,6 +48,18 @@ We have decided to stick to using pixels and not rems because of the risk of hav
 |H1| 24px | Page titles |
 |Highlight text| 16px | This is an alternative for when body text is not big enough - Primary top menu, loading state for whole page, empty and error states for whole page |
 |Caption| 12px | Text/search/dropdown titles, Text/search/dropdown error messages, hint texts and counters |
+
+
+# Buttons
+## Primary button
+The primary button uses Teal/Allports background and white labels/icons. It should be ideally only used for the main action on a page or in a flow. A basic example is for when in a page you can create a new item (New product, New order cycle, New Order, New Enterprise).
+It can include an icon on the left side, but it's not necessary.
+
+| State | Style | Example |
+|Default|White on Allports, 16px|![Screenshot 2023-07-03 at 14 53 29](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/9236a993-c197-4047-ae72-61fdc4274656)|
+|Hover|White on Orient, 16px|![Screenshot 2023-07-03 at 14 53 44](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/e5a56023-a31a-4573-9f3f-52e70af2fb30)|
+|Active|White on Orient,1px inner border Sherpa Blue, 16px|![Screenshot 2023-07-03 at 14 53 57](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/cdef9227-14a9-4e0d-97cc-f775b4b877ca)|
+|Disabled|TBD|TBD|
 
 
 
