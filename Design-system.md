@@ -29,8 +29,8 @@ These colors follow the same palette, just different tone
 |  | Name  | Should be primarily used for |
 |---|---|---|
 | ![#191C1D](https://place-hold.it/30x30/191C1D?text=) | Shark | Body text, Headers, any text that's not interactive |
-| ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  | Porcelain | Table backgrounds, dividers (see secondary nav bottom line, dividers between condensed rows in tables |
 | ![#2E3132](https://place-hold.it/30x30/2E3132?text=)  | Outer Space | Primary and secondary nav |
+| ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  | Porcelain | Table backgrounds, dividers (see secondary nav bottom line, dividers between condensed rows in tables |
 |  ![#ffffff](https://placehold.it/30x30/ffffff?text=) | White | Body background, colored button labels |
 
 # Shadow styles
