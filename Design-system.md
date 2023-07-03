@@ -56,6 +56,7 @@ The primary button uses Teal/Allports background and white labels/icons. It shou
 It can include an icon on the left side, but it's not necessary.
 
 | State | Style | Example |
+|---|---|---|
 |Default|White on Allports, 16px|![Screenshot 2023-07-03 at 14 53 29](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/9236a993-c197-4047-ae72-61fdc4274656)|
 |Hover|White on Orient, 16px|![Screenshot 2023-07-03 at 14 53 44](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/e5a56023-a31a-4573-9f3f-52e70af2fb30)|
 |Active|White on Orient,1px inner border Sherpa Blue, 16px|![Screenshot 2023-07-03 at 14 53 57](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/cdef9227-14a9-4e0d-97cc-f775b4b877ca)|
