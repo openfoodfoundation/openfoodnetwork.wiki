@@ -4,7 +4,9 @@ A baseline for size is:
 - relaxed (height 40px)
 - regular (height 32px)
 - condensed (height 26px)
+
 ![Screenshot 2023-07-05 at 15 14 07](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/89dc67a8-a035-4a19-bab7-838950443a9f)
+
 This should give enough size options for buttons to be used by themselves (for example page empty states - relaxed), near fields (for example a search component - regular) or embedded in smaller containers (for example inside a table row - delete product).
 
 ## Primary button
