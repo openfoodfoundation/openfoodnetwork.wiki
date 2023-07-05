@@ -72,5 +72,12 @@
 * [[Setting up Stripe on an OFN instance]]
 * [[Skylight setup]]
 
-**Design styleguide**
+**Design**
+* [[Design styleguide: colors and shadows]]
+* [[Design styleguide: fonts and text styles]]
+* [[Design styleguide: size and spacing]]
+* [[Design styleguide: icons]]
+* [[Design styleguide: buttons]]
 * [[Design styleguide: fields]]
+* [[Design styleguide: navigation and menus]]
+* [[Design styleguide: tables]]
