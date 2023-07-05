@@ -46,7 +46,7 @@ Disruptive buttons should only be used for deleting entities or canceling an act
 | State | Style | Example |
 |---|---|---|
 |Default|Mojo on White, 1px inner border Mojo, left and right padding 12px, spacing between icon and label 8px, font and icon size 14px|![Screenshot 2023-07-05 at 15 22 40](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/9189d37e-c177-4b1c-97c0-b755862f6895)|
-|Hover|White on Fair Pink, 1px inner border Mojo, 14px|![Screenshot 2023-07-03 at 14 53 44](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/e5a56023-a31a-4573-9f3f-52e70af2fb30)|
+|Hover|White on Fair Pink, 1px inner border Mojo, 14px|![Screenshot 2023-07-05 at 15 22 45](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/58722ea6-c391-4f85-91bb-6c08d48d0aa9)|
 |Active|White on Roof Terracotta, 1px inner border Roof Terracotta, 14px|![Screenshot 2023-07-05 at 15 22 49](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/22c89d05-3f3b-4d3a-a7b6-bf9da620692e)|
 |Focus|Default browser|TBD|
 |Disabled|TBD|TBD|
