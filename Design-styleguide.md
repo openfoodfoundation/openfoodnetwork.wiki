@@ -33,9 +33,7 @@ These colors follow the same palette, just different tone
 | ![#191C1D](https://place-hold.it/30x30/191C1D?text=) | Shark | Body text, Headers, any text that's not interactive |
 | ![#2E3132](https://place-hold.it/30x30/2E3132?text=)  | Outer Space | Primary and secondary nav |
 | ![#BABDBE](https://place-hold.it/30x30/2E3132?text=)  | Silver Sand | Placeholder text |
-
 | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  | Porcelain | Table backgrounds, dividers (see secondary nav bottom line, dividers between condensed rows in tables |
-
 |  ![#F8F9FA](https://placehold.it/30x30/F8F9FA?text=) | Athens Grey | Primary text fields/dropdowns (search on a page) |
 |  ![#ffffff](https://placehold.it/30x30/ffffff?text=) | White | Body background, colored button labels |
 
