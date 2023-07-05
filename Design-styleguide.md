@@ -13,6 +13,7 @@
 | Orient   | `$orient`  | `$color-10`  | ![#006878](https://place-hold.it/30x30/006878?text=)  |
 | Mystic   | `$mystic`  | `$color-11`  | ![#D9E8EB](https://place-hold.it/30x30/D9E8EB?text=)  |
 | Silver Sand   | `$silver-sand`  | `$color-12`  | ![#BABDBE](https://place-hold.it/30x30/BABDBE?text=)  |
+| Athens Grey   | `$athens-grey`  | `$color-13`  | ![#F8F9FA](https://place-hold.it/30x30/F8F9FA?text=)  |
 
 
 Source: https://github.com/openfoodfoundation/openfoodnetwork/blob/backoffice-ui-uplift/app/webpacker/css/admin_v3/globals/palette.scss
@@ -31,9 +32,11 @@ These colors follow the same palette, just different tone
 |---|---|---|
 | ![#191C1D](https://place-hold.it/30x30/191C1D?text=) | Shark | Body text, Headers, any text that's not interactive |
 | ![#2E3132](https://place-hold.it/30x30/2E3132?text=)  | Outer Space | Primary and secondary nav |
-
 | ![#BABDBE](https://place-hold.it/30x30/2E3132?text=)  | Silver Sand | Placeholder text |
+
 | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  | Porcelain | Table backgrounds, dividers (see secondary nav bottom line, dividers between condensed rows in tables |
+
+|  ![#F8F9FA](https://placehold.it/30x30/F8F9FA?text=) | Athens Grey | Primary text fields/dropdowns (search on a page) |
 |  ![#ffffff](https://placehold.it/30x30/ffffff?text=) | White | Body background, colored button labels |
 
 # Shadow styles
