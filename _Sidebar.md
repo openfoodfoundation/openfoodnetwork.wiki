@@ -73,4 +73,4 @@
 * [[Skylight setup]]
 
 **Design styleguide**
-* [[Design styleguide fields]]
+* [[Design styleguide: fields]]
