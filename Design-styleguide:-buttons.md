@@ -1,3 +1,6 @@
+# Figma component page
+https://www.figma.com/file/Natl2ruQYae1uoJxJLAZJG/Back-Office-Component-Library?type=design&node-id=9%3A338&mode=design&t=1wiZVQN51RwsjvVZ-1
+
 # Buttons
 Buttons can come in different colors, styles, sizes and might include icons. Depending on the context of the page or the section of a page,  different styles should be applied. 
 A baseline for size is:
