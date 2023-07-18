@@ -1,21 +1,21 @@
 # Colors
 | name  | technical name  | old name  | html code   |
 |---  |---  |---  |---  |
-| White   | `$white`   | `$color-1`  | ![#ffffff](https://placehold.it/30x30/ffffff?text=)   |
-| Green (Key Lime Pie)  | `$green`   | `$color-2`  | ![#9fc820](https://place-hold.it/30x30/9fc820?text=)  |
-| Teal (Allports)   | `$teal`  | `$color-3`  | ![#008397](https://place-hold.it/30x30/008397?text=)  |
-| Sherpa Blue   | `$dark-blue`   | `$color-4`  | ![#004E5B](https://place-hold.it/30x30/004E5B?text=)  |
-| Red/Orange (Mojo)   | `$red`   | `$color-5`  | ![#c85136](https://place-hold.it/30x30/c85136?text=)  |
-| Yellow (Pizazz)   | `$yellow`  | `$color-6`  | ![#ff9300](https://place-hold.it/30x30/ff9300?text=)  |
-| Light grey (Porcelain)  | `$light-grey`  | `$color-7`  | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=)  |
-| Near-black (Shark)  | `$near-black`  | `$color-8`  | ![#191C1D](https://place-hold.it/30x30/191C1D?text=)  |
-| Dark grey (Outer Space)   | `$dark-grey`   | `$color-9`  | ![#2E3132](https://place-hold.it/30x30/2E3132?text=)  |
-| Orient   | `$orient`  |   | ![#006878](https://place-hold.it/30x30/006878?text=)  |
-| Mystic   | `$mystic`  |   | ![#D9E8EB](https://place-hold.it/30x30/D9E8EB?text=)  |
-| Silver Sand   | `$silver-sand`  |   | ![#BABDBE](https://place-hold.it/30x30/BABDBE?text=)  |
-| Athens Grey   | `$athens-grey`  |   | ![#F8F9FA](https://place-hold.it/30x30/F8F9FA?text=)  |
-| Fair Pink   | `$fair-pink`  |   | ![#FFEFEB](https://place-hold.it/30x30/FFEFEB?text=)  |
-| Roof Terracotta   | `$roof-terracotta`  |   | ![#B83B1F](https://place-hold.it/30x30/B83B1F?text=)  |
+| White   | `$white`   | `$color-1`  | ![#ffffff](https://placehold.it/30x30/ffffff?text=) `#ffffff` |
+| Green (Key Lime Pie)  | `$green`   | `$color-2`  | ![#9fc820](https://place-hold.it/30x30/9fc820?text=) `#9fc820` |
+| Teal (Allports)   | `$teal`  | `$color-3`  | ![#008397](https://place-hold.it/30x30/008397?text=) `#008397` |
+| Sherpa Blue   | `$dark-blue`   | `$color-4`  | ![#004E5B](https://place-hold.it/30x30/004E5B?text=) `#004E5B` |
+| Red/Orange (Mojo)   | `$red`   | `$color-5`  | ![#c85136](https://place-hold.it/30x30/c85136?text=) `#c85136` |
+| Yellow (Pizazz)   | `$yellow`  | `$color-6`  | ![#ff9300](https://place-hold.it/30x30/ff9300?text=) `#ff9300` |
+| Light grey (Porcelain)  | `$light-grey`  | `$color-7`  | ![#EFF1F2](https://place-hold.it/30x30/EFF1F2?text=) `#EFF1F2` |
+| Near-black (Shark)  | `$near-black`  | `$color-8`  | ![#191C1D](https://place-hold.it/30x30/191C1D?text=) `#191C1D` |
+| Dark grey (Outer Space)   | `$dark-grey`   | `$color-9`  | ![#2E3132](https://place-hold.it/30x30/2E3132?text=) `#2E3132` |
+| Orient   | `$orient`  |   | ![#006878](https://place-hold.it/30x30/006878?text=) `#006878` |
+| Mystic   | `$mystic`  |   | ![#D9E8EB](https://place-hold.it/30x30/D9E8EB?text=) `#D9E8EB` |
+| Silver Sand   | `$silver-sand`  |   | ![#BABDBE](https://place-hold.it/30x30/BABDBE?text=) `#BABDBE` |
+| Athens Grey   | `$athens-grey`  |   | ![#F8F9FA](https://place-hold.it/30x30/F8F9FA?text=) `#F8F9FA` |
+| Fair Pink   | `$fair-pink`  |   | ![#FFEFEB](https://place-hold.it/30x30/FFEFEB?text=) `#FFEFEB` |
+| Roof Terracotta   | `$roof-terracotta`  |   | ![#B83B1F](https://place-hold.it/30x30/B83B1F?text=) `#B83B1F` |
 
 
 Source: https://github.com/openfoodfoundation/openfoodnetwork/blob/backoffice-ui-uplift/app/webpacker/css/admin_v3/globals/palette.scss
