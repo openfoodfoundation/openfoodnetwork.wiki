@@ -272,6 +272,10 @@ If this doesnt work you can try to download Command Line Tools from
 https://developer.apple.com/download/more/ (search for "Command Line Tools")
 and install them manually.
 
+### Database sorting issues
+Oddly, it seems that Postgres sorting on macOS behaves differently, so you may get specs that don't work in your local environment.
+([ref](https://dba.stackexchange.com/questions/106964/why-is-my-postgresql-order-by-case-insensitive))
+
 # Optional extras
 ### Manage postgres with Lunchy
 
