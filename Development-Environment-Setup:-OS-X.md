@@ -189,6 +189,8 @@ Karma: a test runner for pure javascript (which we use to test our AngularJS)
 
 [Karma Guide](https://github.com/openfoodfoundation/openfoodnetwork/wiki/Karma)
 
+Also see [optional extras](#optional-extras) below.
+
 ## Step 13. Done
 Now you are ready to follow the [GETTING STARTED guide](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/GETTING_STARTED.md)
 
@@ -270,6 +272,7 @@ If this doesnt work you can try to download Command Line Tools from
 https://developer.apple.com/download/more/ (search for "Command Line Tools")
 and install them manually.
 
+# Optional extras
 ### Manage postgres with Lunchy
 
 You can manage postgres with [Lunchy](https://github.com/eddiezane/lunchy):
