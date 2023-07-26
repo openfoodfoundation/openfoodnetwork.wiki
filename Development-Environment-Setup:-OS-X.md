@@ -274,7 +274,7 @@ and install them manually.
 
 ### Database sorting issues
 Oddly, it seems that Postgres sorting on macOS behaves differently, so you may get specs that don't work in your local environment.
-([ref](https://dba.stackexchange.com/questions/106964/why-is-my-postgresql-order-by-case-insensitive))
+([ref](https://github.com/openfoodfoundation/openfoodnetwork/pull/11007#issuecomment-1650885673))
 
 # Optional extras
 ### Manage postgres with Lunchy
