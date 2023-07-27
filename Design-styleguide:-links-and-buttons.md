@@ -11,6 +11,7 @@ Default links use a combination of the teal colours spectrum. They can include i
 ![Screenshot 2023-07-27 at 16 17 06](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/d53532c9-de8c-4014-9cbe-97755d08a069)
 
 | State | Colour |
+|---|---|
 |Default|$teal|
 |Hover|$orient|
 |Active|$dark-blue|
