@@ -5,8 +5,8 @@ https://www.figma.com/file/Natl2ruQYae1uoJxJLAZJG/Back-Office-Component-Library?
 # Links
 Default links use a combination of the teal colours spectrum. They can include icons, but to keep the link+icon balanced, text and the icon font have different font sizes.
 
-Regular link - 14px
-Icon - 11px
+- Regular link, 14px
+- Icon, 11px
 
 ![Screenshot 2023-07-27 at 16 17 06](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/d53532c9-de8c-4014-9cbe-97755d08a069)
 
