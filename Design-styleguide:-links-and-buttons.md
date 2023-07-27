@@ -1,6 +1,21 @@
 # Figma component page
 https://www.figma.com/file/Natl2ruQYae1uoJxJLAZJG/Back-Office-Component-Library?type=design&node-id=9%3A338&mode=design&t=1wiZVQN51RwsjvVZ-1
 
+
+# Links
+Default links use a combination of the teal colours spectrum. They can include icons, but to keep the link+icon balanced, text and the icon font have different font sizes.
+
+Regular link - 14px
+Icon - 11px
+
+![Screenshot 2023-07-27 at 16 17 06](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/d53532c9-de8c-4014-9cbe-97755d08a069)
+
+| State | Colour |
+|Default|$teal|
+|Hover|$orient|
+|Active|$dark-blue|
+
+
 # Buttons
 Buttons can come in different colors, styles, sizes and might include icons. Depending on the context of the page or the section of a page,  different styles should be applied. 
 A baseline for size is:
