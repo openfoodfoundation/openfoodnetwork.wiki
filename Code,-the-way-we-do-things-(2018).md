@@ -1,4 +1,6 @@
-This page is out of date and pending further discussion, please raise in [#dev](https://openfoodnetwork.slack.com/archives/C2GQ45KNU) if not sure.
+Note: This page is out of date and pending further discussion, please raise in [#dev](https://openfoodnetwork.slack.com/archives/C2GQ45KNU) if not sure.
+
+
 ----
 
 As in all code bases with some years we have different approaches to solve similar problems. Usually developers find better ways of doing things and go for it as they are implementing new features. This page lists and clarifies, for some topics, what are the existing ways of doing something in OFN and what is the recommended way of doing it.
