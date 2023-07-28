@@ -8,7 +8,8 @@ Default links use a combination of the teal colours spectrum. They can include i
 - Regular link, 14px
 - Icon, 11px
 
-![Screenshot 2023-07-27 at 16 17 06](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/d53532c9-de8c-4014-9cbe-97755d08a069)
+![Screenshot 2023-07-28 at 9 25 31](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/c3751194-2488-4b30-930c-7aa2240c1b24)
+
 
 | State | Colour |
 |---|---|
