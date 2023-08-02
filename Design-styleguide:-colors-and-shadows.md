@@ -16,6 +16,7 @@
 | Athens Grey   | `$athens-grey`  |   | ![#F8F9FA](https://place-hold.it/30x30/F8F9FA?text=) `#F8F9FA` |
 | Fair Pink   | `$fair-pink`  |   | ![#FFEFEB](https://place-hold.it/30x30/FFEFEB?text=) `#FFEFEB` |
 | Roof Terracotta   | `$roof-terracotta`  |   | ![#B83B1F](https://place-hold.it/30x30/B83B1F?text=) `#B83B1F` |
+| Totem Pole   | `$totem-pole`  |   | ![#9A260C](https://place-hold.it/30x30/9A260C?text=) `#9A260C` |
 
 
 Source: https://github.com/openfoodfoundation/openfoodnetwork/blob/backoffice-ui-uplift/app/webpacker/css/admin_v3/globals/palette.scss
@@ -32,9 +33,10 @@ These colors follow the same palette, just different tone
 
 | | Name  | Should be primarily used for |
 |---|---|---|
-| ![#B83B1F](https://place-hold.it/30x30/B83B1F?text=) | Roof Terracotta | Active disruptive buttons |
+| ![#9A260C](https://place-hold.it/30x30/9A260C?text=) | Totem Pole | Disruptive buttons |
+| ![#B83B1F](https://place-hold.it/30x30/B83B1F?text=) | Roof Terracotta | Disruptive buttons |
 | ![#c85136](https://place-hold.it/30x30/c85136?text=) | Mojo | Menu, Navigation, Disruptive buttons |
-| ![#FFEFEB](https://place-hold.it/30x30/FFEFEB?text=)  | Fair Pink | Hover disruptive buttons |
+| ![#FFEFEB](https://place-hold.it/30x30/FFEFEB?text=)  | Fair Pink | Disruptive buttons |
 
 |  | Name  | Should be primarily used for |
 |---|---|---|
