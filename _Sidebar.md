@@ -77,7 +77,7 @@
 * [[Design styleguide: fonts and text styles]]
 * [[Design styleguide: size and spacing]]
 * [[Design styleguide: icons]]
-* [[Design styleguide: buttons]]
+* [[Design styleguide: links and buttons]]
 * [[Design styleguide: fields]]
 * [[Design styleguide: navigation and menus]]
 * [[Design styleguide: tables]]
