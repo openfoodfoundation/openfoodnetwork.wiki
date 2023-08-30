@@ -17,7 +17,7 @@ Feature Toggles enable new and experimental features for only a few users or one
 
 * **Group**: A group is defined inside the OFN application: it is strictly linked to our code base. This can be seen as certain set of users that can share same characteristics. You can activate a feature to a group inside the Flipper UI. View the list of groups [here](#list-of-groups-that-can-be-assigned-to-a-feature).
 
-* **Actor**: An actor is a User from a Flipper point of view. Activate a feature to an actor inside the Flipper UI does activate this feature to the corresponding user inside the OFN application. 
+* **Actor**: An actor is usually the logged in user but it can also be an enterprise or something else. It depends on the feature what it defines as actor. It can also be activated for several types of actors so that you can first test it for a user, then an enterprise and finally for the whole instance. The feature description within the Flipper admin UI should tell you how it works.
 
 #### Configure toggling policies for a feature
 
@@ -29,8 +29,9 @@ _NB_: this document doesn't address the configuration by percentage, which is po
 
 It is possible to enable a feature for one (or many) actor inside the Flipper UI. 
 
-An actor is linked to a user by its `flipper id`: knowing the `id` of the user inside the database, the `flipper id` is therefore `Spree::User;[ID]` (for example `Spree::User;1`). To activate a feature to a specific user, simply add an actor by entering in the field its `flipper id`.
-(Find a user in the admin interface, click edit and view the URL to find their user ID).
+An actor is linked by its `flipper id`. You need to know the type of actor and the actor's `id` inside the database and join the two with a semicolon. For example, for a user with id 1 the *flipper id* is `Spree::User;1`. And for an enterprise with id 3, the flipper id is `Enterprise;3`. To activate a feature for a specific actor, go to the Flipper UI, select the feature and add add an actor by entering its `flipper id`.
+
+To find the id of a user, find it in the admin interface, click edit and view the URL. An enterprise's id is in the admin interface under Primary Details and called *OFN UID*.
 
 You can add as many actors as you want to activate them the feature.
 <div>
@@ -38,7 +39,7 @@ You can add as many actors as you want to activate them the feature.
 </div>
 
 ##### Enable a feature for a group
-You can now enable a feature to a group of users. Simply select the group and add it.
+You can also enable a feature for a group of users. Simply select the group and add it.
 <div>
 <img src="https://user-images.githubusercontent.com/296452/114878164-3fa68b80-9e00-11eb-8950-3fd26028f49d.gif" />
 <div>
