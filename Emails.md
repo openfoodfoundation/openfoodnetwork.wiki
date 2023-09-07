@@ -1,7 +1,7 @@
 Note: BROKEN here means "Email is sent in the instances default language instead of the users language". Epic representing the broken cases https://github.com/openfoodfoundation/openfoodnetwork/issues/3243
 
 This page lists all emails sent by the platform:
-1. user signup with confirmation link
+1. user signup with confirmation link (**BROKEN** not working in multi-language)
 2. user welcome (after following confirmation link)
 3. forgotten password (**BROKEN** not working in multi-language)
 4. 1. enterprise welcome email - triggered after enterprise creation on admin/enterprises
@@ -14,6 +14,7 @@ This page lists all emails sent by the platform:
 9. order cancellation email for shop
 10. order invoice email
 11. 1. enterprise manager invite - new account - invitation email (**BROKEN** not working in multi-language)
+UPDATE: This seems to work in multi-language currently.
     2. enterprise manager invite - new account - user signup with confirmation link (**BROKEN** not working in multi-language)
 12. order cycle producers notification
 
