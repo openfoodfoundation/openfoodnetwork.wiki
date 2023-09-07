@@ -2,7 +2,7 @@ Note: BROKEN here means "Email is sent in the instances default language instead
 
 This page lists all emails sent by the platform:
 1. user signup with confirmation link (**BROKEN** not working in multi-language)
-2. user welcome (after following confirmation link)
+2. user welcome (after following confirmation link) (**BROKEN** not working in multi-language)
 3. forgotten password (**BROKEN** not working in multi-language)
 4. 1. enterprise welcome email - triggered after enterprise creation on admin/enterprises
    2. enterprise welcome email - triggered during self-registration in the frontoffice
