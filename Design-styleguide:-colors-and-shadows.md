@@ -52,3 +52,4 @@ These colors follow the same palette, just different tone
 |---|---|---|---|
 | Main menu shadow | Main menu | Shark | box-shadow: 0px 1px 0px rgba(25, 28, 29, 0.05), 0px 2px 2px rgba(25, 28, 29, 0.07); |
 | Table relaxed row shadow | Underline for rows (relaxed - 56px height) of a table | Shark | box-shadow: 0px 1px 0px rgba(25, 28, 29, 0.05); |
+| Dropdown list shadow | For when a dropdown is open | Shark | box-shadow: 0px 0px 8px 0px rgba(25, 28, 29, 0.25);|
