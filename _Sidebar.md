@@ -16,7 +16,6 @@
 * [[Pipeline development process]]
 * [[Bug severity]]
 * [[Feature template (epic)]]
-* [[Story template]]
 * [[Internationalisation (i18n)]]
 * [[Dependency upgrades manifesto]]
 
