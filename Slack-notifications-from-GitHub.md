@@ -1,5 +1,3 @@
-We currently have some Slack notifications set up
-
 There's a few options and it's not immediately clear which one to use, and where to configure it. So here's a reference:
 
 ## Sending from GitHub
