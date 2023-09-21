@@ -3,6 +3,8 @@ This page describes Open Food Network's API.
 ### API DOCUMENTATION
 We use swagger and json-api to document the OFN API. You can see the [Documentation Here](https://openfoodnetwork.org.au/api-docs/index.html?urls.primaryName=OFN%20DFC%20API%20Docs)
 
+If you want to use the API, you can access the [API Handbook](https://ofn-user-guide.gitbook.io/ofn-api-handbook/) in the User Guide
+
 #### Authentication/Authorization
 
 See also [Authentication](Authentication)
