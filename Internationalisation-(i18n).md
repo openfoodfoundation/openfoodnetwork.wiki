@@ -26,6 +26,14 @@ Once you have an account connected to the project (see above), obtain a [Transif
 
 ```
 [https://www.transifex.com]
+rest_hostname = https://rest.api.transifex.com
+token         = 1/5e840xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxf54ca9
+```
+The format has changed recently : https://developers.transifex.com/docs/cli#migrating-from-older-versions-of-the-client
+
+Old version for reference : 
+```
+[https://www.transifex.com]
 hostname = https://www.transifex.com
 password = 1/5e840xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxf54ca9
 username = api
