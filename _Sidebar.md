@@ -37,7 +37,6 @@
 **Testing**
 
 * [[Testing process]]
-* [[Staging with Semaphore]]
 * [[Feature Testing Handbook]]
 * [[Continuous Integration]]
 * [[Parallelized test suite with knapsack]]
