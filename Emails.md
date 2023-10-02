@@ -1,4 +1,4 @@
-Note: BROKEN here means "Email is sent in the instances default language instead of the users language". Epic representing the broken cases https://github.com/openfoodfoundation/openfoodnetwork/issues/3243
+Note: BROKEN here means "Email is sent in the instances default language instead of the users language". Epic representing the broken cases https://github.com/openfoodfoundation/wishlist/issues/357
 
 This page lists all emails sent by the platform:
 1. user signup with confirmation link (**BROKEN** not working in multi-language) [wishlist #469](https://github.com/openfoodfoundation/wishlist/issues/469)
