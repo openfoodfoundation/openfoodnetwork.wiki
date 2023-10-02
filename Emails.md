@@ -30,7 +30,7 @@ Additionally, there are 6 emails related to subscriptions (**BROKEN** not workin
 19. Email requiring Stripe SCA payment authorization from customer (to the customer)
 20. Email informing about Stripe SCA payment, awaiting customer authorization (to the shop owner)
 
-NOTE: currently #5.1 #5.2 and #8 will not work in multi-language for orders placed by a GUEST user or by a customer created in the backoffice because it's difficult to persist guest user locale and there's no way to know what's the customer locale
+NOTE: currently #5.i #5.ii and #8 will not work in multi-language for orders placed by a GUEST user or by a customer created in the backoffice because it's difficult to persist guest user locale and there's no way to know what's the customer locale
 
 NOTE: related to case 11 above, no email is sent when an existing user is added as an manager of an enterprise
 
