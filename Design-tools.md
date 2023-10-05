@@ -15,6 +15,7 @@ Given the above, I would recommend to:
 - give editing access to designers only, unless there's a specific reason to allow others to edit
 - use Mural for workshops, and not Figjam, since Figjam would start charging per seat as soon as people join the board
 - for every Figma file that needs to be shared for feedback, allow everyone **TO VIEW ONLY**. this will avoid any risks of creating new members that we need to pay for
+
 ![Screenshot 2023-10-05 at 11 52 39](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/52066364-34b4-47b0-892d-bbdb76bdc701)
 
 
