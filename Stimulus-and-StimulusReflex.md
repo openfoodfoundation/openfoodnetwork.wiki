@@ -36,6 +36,17 @@ afterEach(() => {
 ``` 
 Note that call to `I18n` needs to made inside the controller. 
 
+### Debugging
+To debug Jest tests, you can add a `debugger;` statement in the code (similar to Rails `binding.pry`), and run with a debugger. I couldn't get the built in `node inspect` mode working, so use this method which loads the Chrome DevTools:
+
+```
+# First time install:
+npm install -g ndb
+
+# Then run prefixed with ndb:
+npx ndb yarn jest spec/javascripts/stimulus/my_controller_test.js
+```
+
 # StimulusReflex
 Documentation : https://docs.stimulusreflex.com/ 
 
@@ -47,5 +58,5 @@ Rails controller live here : https://github.com/openfoodfoundation/openfoodnetwo
 
 And here is an example: https://github.com/openfoodfoundation/openfoodnetwork/blob/master/app/reflexes/example_reflex.rb
 
-## Testing 
+## Testing
 Again there isn't much information about testing, but at least there are some docs (WIP): https://docs.stimulusreflex.com/appendices/testing

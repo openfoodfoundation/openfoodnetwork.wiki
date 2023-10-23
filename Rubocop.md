@@ -1,3 +1,8 @@
+Rubocop is a linter that helps us enforce consistency in coding style.
+
+## Automatic correction
+There is script to do the below steps quickly: see instructions inside `script/rubocop-autocorrect.sh`
+
 ## Fixing all violations of a single cop
 
 In order to fix all the existing occurrences of a cop, we need to run Rubocop with the `--auto-correct` flag and regenerate the `.rubocop_todo.yml` to remove the previous exclusion of that same cop.
