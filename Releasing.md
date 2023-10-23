@@ -16,7 +16,7 @@
 
 Releases follow a set weekly schedule. The release manager in charge will **draft the release on Thursday**, then it will be ready for testers to do their magic and give their approval. Then the release manager will usually **publish and deploy** on Tuesday in their local time.
 
-## How to make a release :spiral_notepad: :white_check_mark: 
+## How to make a release :spiral_notepad: :white_check_mark:
 
 
 * Create a [New Release Issue](https://github.com/openfoodfoundation/openfoodnetwork/issues/new?template=release.md).
@@ -73,7 +73,7 @@ Ensure the release was announced in [#global-community](https://openfoodnetwork.
 
 **Nudge the next person to release**.
 
-## Who has the release power :zap: :muscle: 
+## Who has the release power :zap: :muscle:
 
 All Ha-Ri certified/core devs with server access will now do [releases](https://github.com/openfoodfoundation/openfoodnetwork/wiki/Pipeline-development-process#release) on a rotating basis.
 
@@ -84,7 +84,7 @@ We usually deploy a release for all instances on Tuesdays after publishing the r
 You can deploy to all production servers with:
 
 ```
-ansible-playbook playbooks/deploy.yml --limit all-prod -e "git_version=[release tag]"
+ansible-playbook playbooks/deploy.yml --limit all_prod -e "git_version=[release tag]"
 ```
 
 The first time you do this, you'll need to make sure that you can ssh into all the production servers without being prompted to confirm the authenticity of the host. I (Andy) did this by ssh'ing to each one and manually typing 'yes' at the prompt. 
