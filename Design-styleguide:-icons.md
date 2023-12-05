@@ -1,2 +1,4 @@
 # Icons
 For icons we are using FontaAwesome v3.21. This is self-hosted and available [here](https://github.com/openfoodfoundation/openfoodnetwork/tree/master/app/webpacker/fonts).
+
+The icons can be browsed at https://fontawesome.com/v3/icons/
