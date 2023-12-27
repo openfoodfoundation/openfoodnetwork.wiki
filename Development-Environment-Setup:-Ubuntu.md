@@ -7,13 +7,14 @@ This section is based on instructions [here (22.04)](https://gorails.com/setup/u
 The version of Ruby used in OFN is [shown here](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/.ruby-version). At the time of writing it is 3.0.3. If it has changed, the commands below starting with `rbenv` will need to be adjusted ([and this guide updated](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/CONTRIBUTING.md)).
 
 The version of Node is [shown here](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/.node-version). It's recommended to install [nodenv](https://github.com/nodenv/nodenv) to ensure you have the matching version (please update this page if you do it successfully). Alternatively you can install as per below.
+We are using imagemagick and libvips for image processing.
 
 	sudo apt install curl
 	curl -sL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
 	curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
 	echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
 	sudo apt update
-	sudo apt install git-core zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev nodejs yarn
+	sudo apt install git-core zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev nodejs yarn imagemagick libvips
 	   
 	cd
 	git clone https://github.com/rbenv/rbenv.git ~/.rbenv
