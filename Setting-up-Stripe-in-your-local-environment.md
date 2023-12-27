@@ -45,7 +45,7 @@ This can be found under the section [Listen to Stripe events]( https://dashboard
 
 and log-in as super admin.
 
-6. Visit `/admin/stripe_connect_settings/edit`. A green box should appear, confirming the values set up in the previous step. Activate the checkbox to enable Stripe, and click update.
+6. Visit `/admin/stripe_connect_settings/edit`. A green box should appear, confirming the values set up in the previous step. Activate the checkbox to enable Stripe for users, and click update.
 
 ![image](https://github.com/openfoodfoundation/openfoodnetwork/assets/49817236/36755619-7390-4207-8135-edcf12241877)
 
@@ -56,15 +56,19 @@ We'll need to set up our local Stripe enterprise account.
 
 ![image](https://github.com/openfoodfoundation/openfoodnetwork/assets/49817236/61cdb74c-dac2-4697-97d3-d215b0cb9777)
 
-8. Clicking it should ask for agreement, and then prompt you to select a Stripe account (other than the one used for the global instance) as the merchant account. Select `Test mode` and select the account you've designated before, for this purpose. Then, click, `Skip this step`.
+8. Clicking it should ask for agreement, and then prompt you to select a Stripe account. If you logged out from Stripe, you will first be asked to log in again. Select `Test mode` (if not already active) and select the account you've designated before (other than the one used for the global instance), as the merchant account. Then, click, `Skip this form`.
 
-9. You'll be redirected to a screen requesting you to set up a Stripe redirect URI:
+9. You might be redirected to a screen requesting you to set up a Stripe redirect URI. I wasn't redirected to that page, but it looks like this:
 
 ![image](https://github.com/openfoodfoundation/openfoodnetwork/assets/49817236/e907724e-a310-4776-8350-cc8e6627a564)
 
-10. To do so, visit your Stripe dashboard and select the account you've designated to be your global Stripe account (i). Visit the [Connect Settings](https://dashboard.stripe.com/test/settings/connect) section.
+10. To set up the redirect URI, visit your Stripe dashboard and select the account you've designated to be your global Stripe account (i). Visit the [Connect Settings](https://dashboard.stripe.com/test/settings/connect) section. It's hard to find, so use the provided link, or click on the gearwheel in the top right corner of the screen, select 'Settings' and then find 'Connect - Settings'.
 
-11. Scroll down and, under **Integration** > **Redirects**, click `+ Add URI`; add `http://0.0.0.0:3000/stripe/callbacks` (or `localhost` instead of `0.0.0.0:3000` if that's suitable for your local env)
+![image](https://github.com/openfoodfoundation/openfoodnetwork/assets/1790176/911e5bc9-d8ae-4d59-bb49-66bef20bd8d0)
+
+11. Scroll down and, under **Integration** > **Redirects**, click `+ Add URI`, add `http://0.0.0.0:3000/stripe/callbacks` (or `localhost` instead of `0.0.0.0:3000` if that's suitable for your local environment), and activate the OAuth switch for Standard accounts.
+
+![image](https://github.com/openfoodfoundation/openfoodnetwork/assets/1790176/30ab9c95-0672-4109-a411-3917bbe366c2)
 
 12. Go back to the browser window, where the app is running, and repeat step 7. You should be able to see that your shop was successfully connected. :rocket: 
 
