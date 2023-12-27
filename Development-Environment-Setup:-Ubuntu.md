@@ -62,7 +62,7 @@ Check the console output for error messages. Here are hints how to fix them:
 - `Unable to connect to server: could not connect to server: Connection refused : Is the server running on host "localhost" and accepting TCP/IP connections on port 5432?`
   - Look for the port number in the message and make sure that the same port is set in the `postgresql.conf` file. You should find the file in `/etc/postgresql/<version>/main`.
   - Restart PostgreSQL by running `sudo service postgresql restart`
-- Error: EACCES: permission denied, access '<SOME_PATH>'
+- `Error: EACCES: permission denied, access '<SOME_PATH>'`
   - Maybe the best way is to run the script as sudo, I haven't tried that. For me the steps below worked - probably not recommended.
   - You can check the access rights with `ls -la '<SOME_PATH>'`.
   - Change ownership to your user with `sudo chown -R <$USER> <SOME_PATH>`.
