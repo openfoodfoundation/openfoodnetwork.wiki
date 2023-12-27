@@ -6,7 +6,7 @@ This section is based on instructions [here (22.04)](https://gorails.com/setup/u
 
 The version of Ruby used in OFN is [shown here](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/.ruby-version). At the time of writing it is 3.1.4. If it has changed, the commands below starting with `rbenv` will need to be adjusted ([and this guide updated](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/CONTRIBUTING.md)).
 
-The version of Node is [shown here](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/.node-version). It's recommended to install [nodenv](https://github.com/nodenv/nodenv) to ensure you have the matching version (please update this page if you do it successfully). Alternatively you can install as per below.
+The version of Node is [shown here](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/.node-version). It's recommended to install [nodenv](https://github.com/nodenv/nodenv) to ensure you have the matching version. Here is a great script to install it: [Installing nodenv on Ubuntu](https://gist.github.com/mrbar42/faa10a68e32a40c2363aed5e150d68da). Alternatively you can install as per below.
 We are using imagemagick and libvips for image processing.
 
 	sudo apt install curl
