@@ -12,6 +12,8 @@ i) a global Stripe account -> This corresponds to the Stripe account which will 
 
 ii) a merchant/shop Stripe account -> This corresponds to the account  OFN hubs and shops, which are able to receive payments from customers. There are several of such accounts per instance, one per shop.
 
+**Note:** It might be possible and even helpful to do steps 10 and 11 of the following instructions after step 6, and then continue with step 7. But this is not tested.
+
 To set up Stripe locally, you'll need to:
 
 1. Log into https://dashboard.stripe.com/
@@ -74,6 +76,12 @@ We'll need to set up our local Stripe enterprise account.
 
 ![image](https://github.com/openfoodfoundation/openfoodnetwork/assets/49817236/778d972f-a84c-496d-bb0c-89e461159997)
 
-13. Finally: try it out. Open a shop, with some products, associated to that hub, and place some orders. You should be able to see payments on your Stripe Dashboard - you'll need to select the shop account (ii) under the [Payments section](https://dashboard.stripe.com/test/payments).
+13. Now create a payment method using Stripe.
+
+![image](https://github.com/openfoodfoundation/openfoodnetwork/assets/1790176/bf62653a-0fc4-4036-a298-820322da766e)
+
+14. Finally: try it out. Open an order cycle, with some products, associated to that hub, the Stripe payment method and place some orders. You should be able to see payments on your Stripe Dashboard - you'll need to select the shop account (ii) under the [Payments section](https://dashboard.stripe.com/test/payments).
+
+![image](https://github.com/openfoodfoundation/openfoodnetwork/assets/1790176/b4fe91cc-e3e4-40a7-b739-3fdae27a61c4)
  
 Further info and a WIP: a sequence diagram representing our Stripe integration on OFN.
