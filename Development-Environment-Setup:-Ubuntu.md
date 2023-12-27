@@ -58,7 +58,7 @@ Then run the setup script
 
 	script/setup
 
-Check the console output for error messages. Here are hints how to fix them:
+Check the console output for error messages. Here are hints how to fix them. Then run the script again.
 - `Unable to connect to server: could not connect to server: Connection refused : Is the server running on host "localhost" and accepting TCP/IP connections on port 5432?`
   - Look for the port number in the message and make sure that the same port is set in the `postgresql.conf` file. You should find the file in `/etc/postgresql/<version>/main`.
   - Restart PostgreSQL by running `sudo service postgresql restart`
