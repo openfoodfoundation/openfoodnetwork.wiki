@@ -60,3 +60,7 @@ And here is an example: https://github.com/openfoodfoundation/openfoodnetwork/bl
 
 ## Testing
 Again there isn't much information about testing, but at least there are some docs (WIP): https://docs.stimulusreflex.com/appendices/testing
+
+A first attempt at unit testing with [podia/stimulus_reflex_testing](https://github.com/podia/stimulus_reflex_testing) can be found here: [products_reflex_spec.rb](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/spec/reflexes/products_reflex_spec.rb)
+
+Feature testing may require special handling too, a WIP example is here: https://github.com/openfoodfoundation/openfoodnetwork/pull/11846/files?w=1#diff-a9121f9cf81a45831c37af292112b376c103c7fa28036700be08882d6684239f
