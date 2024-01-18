@@ -37,7 +37,7 @@
 **Testing**
 
 * [[Testing process]]
-* [[Feature Testing Handbook]]
+* [OFN Testing Documentation](https://ofn-user-guide.gitbook.io/ofn-testing-handbook/) (Handbooks)
 * [[Continuous Integration]]
 * [[Parallelized test suite with knapsack]]
 * [[Karma]]
