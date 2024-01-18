@@ -18,4 +18,9 @@ In order to run a charge offline, we use the [Setup Intent API](https://stripe.c
 
 Once the card is set up for offline payments, the card issuer still may require the additional authorization. If this happens, we send the customer an email requesting that they visit an OFN url, which then redirects them to the Stripe-provided authorization url for the payment. In the case of a subscription, we also send the hub manager an email letting them know that the payment requires additional authorization.
 In the case of the shop manager adding the payment themselves, we only email the customer. 
+
+## Development
+* See [[Setting up Stripe in your local environment]] if you need to develop changes to the integration
+* See [[Stripe testing]] to work on tests or re-record fixtures
+
  
