@@ -1,8 +1,10 @@
 OpenFoodNetwork is in the process of moving away from AngularJS, and move to using Stimulus and StimulusReflex to keep highly interactive pages.
 
 # Stimulus:
- - handbook : https://stimulus.hotwired.dev/handbook/introduction
- - documentation: https://docs.stimulusreflex.com/
+Handbook : https://stimulus.hotwired.dev/handbook/introduction
+
+> Stimulus is a JavaScript framework ... designed to enhance static or server-rendered HTML — the “HTML you already have” — by connecting JavaScript objects to elements on the page using simple annotations.
+
 
 Our stimulus controllers live here : https://github.com/openfoodfoundation/openfoodnetwork/tree/master/app/webpacker/controllers
 
@@ -50,17 +52,17 @@ npx ndb yarn jest spec/javascripts/stimulus/my_controller_test.js
 # StimulusReflex
 Documentation : https://docs.stimulusreflex.com/ 
 
+> We extend the capabilities of both [Rails](https://rubyonrails.org/) and [Stimulus](https://stimulus.hotwired.dev/) by intercepting user interactions and passing them to Rails over real-time websockets. These interactions are processed by Reflex actions that change application state. The current page is quickly re-rendered and the changes are sent to the client using [CableReady](https://cableready.stimulusreflex.com/). The page is then [morphed](https://github.com/patrick-steele-idem/morphdom) to reflect the new application state.
+
+
 Same as for Stimulus, StimulusReflex javascript controllers live here : https://github.com/openfoodfoundation/openfoodnetwork/tree/master/app/webpacker/controllers
 
-And here is an example : https://github.com/openfoodfoundation/openfoodnetwork/blob/master/app/webpacker/controllers/example_controller.js
-
-Rails controller live here : https://github.com/openfoodfoundation/openfoodnetwork/tree/master/app/reflexes
-
-And here is an example: https://github.com/openfoodfoundation/openfoodnetwork/blob/master/app/reflexes/example_reflex.rb
+Rails controllers are called "reflexes" : https://github.com/openfoodfoundation/openfoodnetwork/tree/master/app/reflexes
 
 ## Testing
 Again there isn't much information about testing, but at least there are some docs (WIP): https://docs.stimulusreflex.com/appendices/testing
 
 A first attempt at unit testing with [podia/stimulus_reflex_testing](https://github.com/podia/stimulus_reflex_testing) can be found here: [products_reflex_spec.rb](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/spec/reflexes/products_reflex_spec.rb)
 
-Feature testing may require special handling too, a WIP example is here: https://github.com/openfoodfoundation/openfoodnetwork/pull/11846/files?w=1#diff-a9121f9cf81a45831c37af292112b376c103c7fa28036700be08882d6684239f
+Feature testing may require special handling too. Here's an example special handling for the loading screen: 
+https://github.com/openfoodfoundation/openfoodnetwork/blob/6c2f958b3fdb0a309117893489fb5c54a97f375c/spec/system/admin/products_v3/products_spec.rb#L553 (make sure to also check the current version in case it's been improved).
