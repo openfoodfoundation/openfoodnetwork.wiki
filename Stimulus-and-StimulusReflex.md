@@ -66,3 +66,7 @@ A first attempt at unit testing with [podia/stimulus_reflex_testing](https://git
 
 Feature testing may require special handling too. Here's an example special handling for the loading screen: 
 https://github.com/openfoodfoundation/openfoodnetwork/blob/6c2f958b3fdb0a309117893489fb5c54a97f375c/spec/system/admin/products_v3/products_spec.rb#L553 (make sure to also check the current version in case it's been improved).
+
+# Examples
+Pages using Stimulus or Reflex include:
+* [[Bulk Edit Products admin interface]]
