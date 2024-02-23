@@ -11,7 +11,6 @@ To learn about using the software, see the [OFN User Guide](https://guide.openfo
 [Discourse](http://community.openfoodnetwork.org/) | Forum for in-depth feature discussion, community updates, processes, international conversations.
 [Slack](https://openfoodnetwork.org/slack-invite) | Real-time conversations on development, deployment, features, and other community issues needing synchronous conversations. Use the #dev channel if you need help setting up.
 [GitHub](https://github.com/openfoodfoundation/openfoodnetwork) | Issues are used for bugs and features from the backlog that will be implemented.
-[ZenHub](https://www.zenhub.io/) | For agile kanban issue management.
 
 A full set of tools used can be seen on [StackShare](http://stackshare.io/open-food-network-uk/open-food-network-uk) (setup for UK but similar for most instances).
 
