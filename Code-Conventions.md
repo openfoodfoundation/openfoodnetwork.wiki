@@ -2,6 +2,13 @@ Firstly, code conventions are enforced by Rubocop, in order to improve code cons
 
 This pages lists additional conventions that are not verified by Rubocop, but we agree to follow.
 
+# Ruby/Rails
+
+Use existing code convention patterns where appropriate. Including:
+
+## Queries
+Please adhere to the naming convention when introducing new query-related services in the `app/queries` folder. This consistency will streamline code readability and maintain a clear understanding of the purpose of each service.
+
 # Database Migrations
 
 See this guide: [[Database-migrations]]
