@@ -1,4 +1,6 @@
-This pages lists conventions that are not verified by [Rubocop](http://batsov.com/rubocop/) but we agree to follow.
+Firstly, code conventions are enforced by Rubocop, in order to improve code consistency and quality. Please ensure you check with Rubocop before each commit (consider adding it to a pre-commit hook).
+
+This pages lists additional conventions that are not verified by Rubocop, but we agree to follow.
 
 # Database Migrations
 
