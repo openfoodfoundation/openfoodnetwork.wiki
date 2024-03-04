@@ -31,11 +31,6 @@ When you have to insert an arbitrary Ruby string to a Javascript or Angular expr
 "{description: '#{j enterprise.description}'}"
 ```
 
-# CSS
-
-### Prefer % to vh
-For positioning use % values, not viewport-units (vh, etc) (viewport-units are not supported by all the browsers we want to support, see [here](https://caniuse.com/#feat=viewport-units))
-
 # Tests
 
 ### Prefer `to have_not` as a feature matcher style (instead of `to_not have`)
