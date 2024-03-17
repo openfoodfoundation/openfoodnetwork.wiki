@@ -63,3 +63,9 @@ If a product is a shared resource, the user can only set its MSQ at the product 
 
 1. This might be a lot of work, since the existing products don't conform to this system.
 2. This amount of work will only grow as we get more products on the system.
+
+
+## Current state
+I'm not sure how relevant this old document is, but here's a visual of how the fields are currently used and displayed in the admin interface:
+![Variant unit values](https://github.com/openfoodfoundation/openfoodnetwork/assets/4188088/14391d4f-bfc6-453a-b2f4-d6f7d1057c80)
+
