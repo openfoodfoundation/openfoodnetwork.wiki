@@ -7,7 +7,7 @@ This guide describes how to make sure your PR is GREAT, if you just starting out
 ### Use your own fork
 
 Create a fork when starting your work, even if you have write permissions to the central repository. Keep all your development branches there. 
-Most branches are solving one issue. It's useful to include the issue number in the branch name, for example `3727-first-credit-card-default`.
+Most branches are solving one issue. You may find it useful to include the issue number in the branch name, for example `3727-first-credit-card-default`.
 
 When your code is ready, create a pull request against the central repository, and fill in the template.
 
@@ -22,13 +22,13 @@ We have a guide to [making a great commit](https://github.com/openfoodfoundation
 
 
 ### Prefer `git rebase` to `git merge` for keeping up to date
-Please avoid unnecessary merge commits wherever possible. If you are the only one working on your PR, and you need to update your PR with upstream changes from the `master` branch, please use the `git rebase` tool, rather than `git merge`. This helps keep your commit history clean and readable, and therefore easier to understand. For example, on your local machine:
+Please avoid unnecessary merge commits wherever possible. If you are the only one working on your PR, and you need to update your PR with upstream changes from the `master` branch, please use the `git rebase` tool, rather than `git merge`. This helps keep your commit history clean and readable, and therefore easier to understand. For example, on your local machine (assuming `upstream` is the openfoodfoundation remote):
 
 ````bash
-git fetch origin # updates origin/master
+git fetch upstream # updates upstream/master
 git checkout your-pr-branch
-git rebase origin/master # rebases your changes on top of origin/master
-git push your-fork your-pr-branch --force-with-lease # updates your PR, overwriting your previous changes
+git rebase upstream/master # rebases your changes on top of upstream/master
+git push --force-with-lease # updates your PR, overwriting your previous changes
 ````
 
 ### Unit test everything
