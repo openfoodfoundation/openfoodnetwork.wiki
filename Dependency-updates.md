@@ -1,4 +1,4 @@
-We use Dependabot to automatically create PRs for updating gems or JS packages.
+We use Dependabot to automatically create PRs for updating Ruby gems or JS packages.
 
 Sometimes, these updates will cause a problem in the application, which will result in failed tests. A developer will need to investigate to find out why it has failed, and work out how to fix it.
 
