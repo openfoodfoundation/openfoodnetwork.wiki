@@ -11,4 +11,5 @@ Sometimes, these updates will cause a problem in the application, which will res
      ![Screenshot 2024-04-02 at 11 00 54 am](https://github.com/openfoodfoundation/openfoodnetwork/assets/4188088/320fefa6-ec56-4f3a-997b-eaca9d35a3f3)
 3. Attempt to fix the problem
    - If it is a complex issue, or may require a change to functionality, first provide your diagnosis and request feedback by mentioning `@openfoodfoundation/developers`.
+   - You'll need to create the branch in your forked repo, and create a new PR. Please reference the original PR ID in the description.
 
