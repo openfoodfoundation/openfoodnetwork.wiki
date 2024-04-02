@@ -17,7 +17,7 @@
 * [[Bug severity]]
 * [[Feature template (epic)]]
 * [[Internationalisation (i18n)]]
-* [[Dependency upgrades manifesto]]
+* [[Dependency updates]]
 
 **Development**
 
