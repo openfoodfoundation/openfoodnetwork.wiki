@@ -1,4 +1,4 @@
-OpenFoodNetwork is in the process of moving away from AngularJS, and move to using Stimulus and StimulusReflex to keep highly interactive pages.
+OpenFoodNetwork is in the process of moving away from AngularJS, and move to using Stimulus ~~and StimulusReflex~~ to keep highly interactive pages.
 
 # Stimulus:
 Handbook : https://stimulus.hotwired.dev/handbook/introduction
@@ -49,7 +49,10 @@ npm install -g ndb
 npx ndb yarn jest spec/javascripts/stimulus/my_controller_test.js
 ```
 
-# StimulusReflex
+# ~~StimulusReflex~~
+Update 2024-04-04: We are considering alternatives for the SR stack, due to its inability to guarantee a response to requests made. Please discuss any work regarding StimulusReflex in #dev before starting.
+
+----
 Documentation : https://docs.stimulusreflex.com/ 
 
 > We extend the capabilities of both [Rails](https://rubyonrails.org/) and [Stimulus](https://stimulus.hotwired.dev/) by intercepting user interactions and passing them to Rails over real-time websockets. These interactions are processed by Reflex actions that change application state. The current page is quickly re-rendered and the changes are sent to the client using [CableReady](https://cableready.stimulusreflex.com/). The page is then [morphed](https://github.com/patrick-steele-idem/morphdom) to reflect the new application state.
@@ -70,3 +73,6 @@ https://github.com/openfoodfoundation/openfoodnetwork/blob/6c2f958b3fdb0a3091178
 # Examples
 Pages using Stimulus or Reflex include:
 * [[Bulk Edit Products admin interface]]
+
+# CableReady
+wtf.. there's more.
