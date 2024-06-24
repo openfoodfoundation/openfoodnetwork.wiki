@@ -1,4 +1,6 @@
-OpenFoodNetwork is in the process of moving away from AngularJS, and move to using Stimulus ~~and StimulusReflex~~ to keep highly interactive pages.
+OpenFoodNetwork is in the process of moving away from AngularJS v1, and move to using Stimulus ~~and StimulusReflex~~ to keep highly interactive pages.
+
+Our goal is to tend towards "[Reactive Rails](https://community.openfoodnetwork.org/t/reactive-rails/2125/66)" to keep our focus on building with the Rails stack, and avoid developing "Single Page App"-style javascript where possible.
 
 # Stimulus:
 Handbook : https://stimulus.hotwired.dev/handbook/introduction
