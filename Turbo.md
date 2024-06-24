@@ -19,3 +19,8 @@ Although it appears very simple, we have had a bit of a learning curve though.
   * doesn't raise any JS errors when turbo-stream target is not found. That would save time debugging.
   * There's probably other errors/notices that could be raised when a turbo action doesn't work
   * I think there should be a turbo_frame accept/format so you can tailor rendering for that context (eg render only the frame, without surrounding layout html)
+
+
+## Pages using Turbo include:
+
+[Bulk Edit Products admin interface](https://github.com/openfoodfoundation/openfoodnetwork/wiki/Bulk-Edit-Products-admin-interface)
