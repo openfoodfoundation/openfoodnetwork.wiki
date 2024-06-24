@@ -32,7 +32,7 @@
 * [[Rubocop]]
 * [[Angular and OFN]]
 * [[Feature toggles]]
-* [[Stimulus and StimulusReflex]]
+* [[Stimulus]] and [[Turbo]]
 
 **Testing**
 
