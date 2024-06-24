@@ -2,6 +2,8 @@ OpenFoodNetwork uses Angular.js for the public-facing interface. Angular is a co
 
 Our application poses some uncommon issues and so contains some unusual design choices - deviating from the "Angular way" in specific cases.
 
+Note that we are in the process of saying "[Bye Bye Angular](https://github.com/openfoodfoundation/openfoodnetwork/issues/9477)", but still need to support the existing Angular implementation.
+
 ## Things you should read
 * [Understanding Scopes](https://github.com/angular/angular.js/wiki/Understanding-Scopes)
 * [Coffeescript Cookbook](http://coffeescriptcookbook.com/)
