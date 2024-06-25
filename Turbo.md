@@ -9,6 +9,11 @@ We can integrate features such as Turbo Frames and Turbo Streams in a way that c
 
 Although it appears very simple, we have had a bit of a learning curve though.
 
+### Tips
+* Use a debugging tool to verify when Turbo is working as expected. See `hotwire-debug` below.
+* If you need an action that's more specific than the built in [Turbo Stream actions](https://turbo.hotwired.dev/handbook/streams#stream-messages-and-actions), consider adding [`turbo_power`](https://github.com/marcoroth/turbo_power)
+* Check that turbo is not disabled or altered by parent dom elements (eg `data-turbo="false"`)
+
 ### Gotchas
 (dcook suggestions June 2024)
 
