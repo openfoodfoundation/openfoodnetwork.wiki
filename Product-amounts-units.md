@@ -73,5 +73,5 @@ And a diagram of the relationship between fields:
 ![Variant units](https://github.com/openfoodfoundation/openfoodnetwork/assets/4188088/b458303c-6179-4f9e-a495-12513c486e57)
 
 Note:
-* These diagrams are missing `variant_unit_name`, which appears with the product when you choose "Items". It is different to `unit_description`.
+* These diagrams are missing `spree_products.variant_unit_name`, which appears when you choose "Items". It is different to `unit_description`.
 * Product unit fields are scheduled to be moved to the variant (https://github.com/openfoodfoundation/openfoodnetwork/issues/9069)
