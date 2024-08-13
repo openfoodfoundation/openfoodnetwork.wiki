@@ -48,13 +48,7 @@ As per the [Getting Started](https://github.com/openfoodfoundation/openfoodnetwo
 
 ## Step 4. Run the setup script and final steps
 
-The next step is to run the setup script. This currently gives some error messages about missing dependencies, however these do not prevent you starting the dev server. If they bother you, you can avoid them with:
-
-	yarn add @babel/core
-	yarn add @hotwired/stimulus
-	yarn add @babel/plugin-transform-runtime
-
-Then run the setup script
+The next step is to run the setup script:
 
 	script/setup
 
