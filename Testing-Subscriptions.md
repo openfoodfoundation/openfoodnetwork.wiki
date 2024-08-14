@@ -8,7 +8,7 @@ DO NOT DO THIS IN PRODUCTION
 
 **Procedure 1** (recommended)
 - Login to the server
-- Go to the app folder for example "cd app/openfoodnetwork/current"
+- Go to the app folder for example "cd apps/openfoodnetwork/current"
 
 Edit the Order Cycle and take the Order Cycle ID from the URL.
 
