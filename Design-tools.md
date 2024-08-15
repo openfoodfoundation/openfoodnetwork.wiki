@@ -2,6 +2,8 @@
 
 [Figma](https://www.figma.com/) is a design software to create mockups, prototypes and collaboration boards. We currently have a [professional plan](https://www.figma.com/pricing/) for our "team".
 
+The owner of the Figma organisation is the account connected to hello@openfoodnetwork.org.au. Please reach out to AU OFN folks if you need access to it.
+
 In Figma, a team is a group of registered users.
 Each user might have different permissions for team management and file viewing/editing.
 
@@ -18,5 +20,10 @@ Given the above, I would recommend to:
 
 
 ![Screenshot 2023-10-05 at 11 52 39](https://github.com/openfoodfoundation/openfoodnetwork/assets/6696729/52066364-34b4-47b0-892d-bbdb76bdc701)
+
+At the moment there are quite a few people with admin role, who can assign editing permissions to accounts.
+Either Rachel or someone in the AU team with access to the hello@openfoodnetwork.org.au account can grant editing permissions.
+
+
 
 
