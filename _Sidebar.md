@@ -11,7 +11,7 @@
 * [[Windows|Development-Environment-Setup:-Windows]]
 * [[Docker|https://github.com/openfoodfoundation/openfoodnetwork/tree/master/docker/README.md]]
 
-[[Contributing | https://github.com/openfoodfoundation/openfoodnetwork/blob/master/CONTRIBUTING.md]]
+**[[Contributing | https://github.com/openfoodfoundation/openfoodnetwork/blob/master/CONTRIBUTING.md]]**
 
 * [[Pipeline development process]]
 * [[Bug severity]]
