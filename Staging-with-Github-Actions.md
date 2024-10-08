@@ -15,7 +15,7 @@ To achieve this, you'll need:
 
 After logging into Github, there are two ways you can trigger a staging workflow.
 
-i) By adding a `pr-staging-*` label to the PR
+#### i) By adding a `pr-staging-*` label to the PR
 
 - visit the URL of the target PR, like `https://github.com/openfoodfoundation/openfoodnetwork/pull/<pr_number>`
 - and click the wheel from the _Labels_ section, selecting one of the `pr-staging-*` labels:
@@ -26,7 +26,7 @@ You can check if the workflow trigger was successful, by visiting the **Github A
 
 ![image](https://github.com/openfoodfoundation/openfoodnetwork/assets/49817236/f7c9205a-27e7-425d-b10e-64417cddf54f)
 
-ii) Via the **Actions** section
+#### ii) Manually, via the **Actions** section
 
 As above, visit the Actions section, and:
 
