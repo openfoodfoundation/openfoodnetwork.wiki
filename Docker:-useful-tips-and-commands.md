@@ -20,9 +20,11 @@ There are a few options you can try, see  https://github.com/ryanb/letter_opener
 ### FAQs
 
 To run any of these commands, you need a container running first, so you should do this first:
+
 `sudo docker compose up --build`
 
 To run the containers in detached mode, so that you don't see the server log, you can just the -d flag:
+
 `sudo docker compose up -d`
  
 - How to have a bash interface inside the container?
