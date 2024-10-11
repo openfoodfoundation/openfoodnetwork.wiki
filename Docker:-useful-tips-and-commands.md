@@ -20,16 +20,16 @@ There are a few options you can try, see  https://github.com/ryanb/letter_opener
 ### FAQs
 
 To run any of these commands, you need a container running first, so you should do this first:
-`sudo docker-compose up --build`
+`sudo docker compose up --build`
  
 - How to have a bash interface inside the container?
-`sudo docker-compose exec web bash`
+`sudo docker compose exec web bash`
 
 - How to run a command inside the container?
-`sudo docker-compose exec web bash -c 'bundle install'`
+`sudo docker compose exec web bash -c 'bundle install'`
 
 - How to run karma tests inside the container:
-`sudo docker-compose exec web bash -c 'bundle exec rake karma:start'`
+`sudo docker compose exec web bash -c 'bundle exec rake karma:start'`
 
 - How to access the database that the web container is using?
-`docker-compose exec db psql -U ofn -d open_food_network_dev`
+`docker compose exec db psql -U ofn -d open_food_network_dev`
