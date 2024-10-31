@@ -65,11 +65,6 @@ The script above does not install foreman, which is used to start the dev server
 
 	gem install foreman
 
-Node.js needs an option to be set to tell it to use an older SSL provider, otherwise `foreman start` will throw a load of errors and then exit.
-
-	echo 'export NODE_OPTIONS=--openssl-legacy-provider' >> ~/.bashrc
-	exec $SHELL
-
 Exit your shell and reopen it for the setting to take effect. You can then run the dev server with
 
 	foreman start
