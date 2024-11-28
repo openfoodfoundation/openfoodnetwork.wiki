@@ -169,6 +169,9 @@ All translation keys used by the Javascript should be put under the "js." namesp
 
 See [#2721](https://github.com/openfoodfoundation/openfoodnetwork/issues/2721) and [#2722](https://github.com/openfoodfoundation/openfoodnetwork/issues/2722) for context.
 
+### [Flatpickr](https://github.com/zokioki/flatpickr-rails) Locale Configuration
+- We are using Flatpickr for the date-time picker.
+- Whenever a new language/locale is added, we need to configure its respective flatpickr locale [here](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/app/webpacker/controllers/flatpickr_controller.js) as well.
 ## Further reading
 
 * [Transifex Maintainers and Governance](https://community.openfoodnetwork.org/t/transifex-maintainers-and-governance/867)
