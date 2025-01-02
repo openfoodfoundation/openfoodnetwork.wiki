@@ -73,6 +73,17 @@ A first attempt at unit testing with [podia/stimulus_reflex_testing](https://git
 Feature testing may require special handling too. Here's an example special handling for the loading screen: 
 https://github.com/openfoodfoundation/openfoodnetwork/blob/6c2f958b3fdb0a309117893489fb5c54a97f375c/spec/system/admin/products_v3/products_spec.rb#L553 (make sure to also check the current version in case it's been improved).
 
+## Upgrades
+Dependabot will try bumping just one dependency, but there's actually four that need updating together (🙄). 
+Make sure you wait at least a week after a release, because there's probably something wrong with it at first.
+Here's a shortcut to do it manually:
+```
+bundle update --conservative stimulus_reflex
+bundle update --conservative cable_ready
+yarn upgrade --latest stimulus_reflex
+yarn upgrade --latest cable_ready
+```
+
 # Examples
 Pages using Stimulus or Reflex include:
 * [[Bulk Edit Products admin interface]]
