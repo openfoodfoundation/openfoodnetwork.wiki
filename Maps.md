@@ -1,6 +1,6 @@
 ### Initial setup
 
-Read in the [ofn-install wiki](https://github.com/openfoodfoundation/ofn-install/wiki/Google-Maps) about getting an API key if you want to set up a staging or production server.
+Read in the [ofn-install wiki](https://github.com/openfoodfoundation/ofn-install/wiki/Maps) about getting an API key if you want to set up a staging or production server.
 
 ### OpenStreetMaps
 
