@@ -1,7 +1,7 @@
 OpenFoodNetwork is in the process of saying "[Bye Bye Angular](https://github.com/openfoodfoundation/openfoodnetwork/issues/9477)",
 and moving towards "[Reactive Rails](https://community.openfoodnetwork.org/t/reactive-rails/2125/66)" to keep our focus on building with the Rails stack.
 
-To support this, we are using Stimulus and ~~StimulusReflex~~ Turbo to maintain interactive pages where necessary.
+To support this, we are using Stimulus and ~~StimulusReflex~~ [[Turbo]] to maintain interactive pages where necessary.
 
 # Stimulus:
 Handbook : https://stimulus.hotwired.dev/handbook/introduction
