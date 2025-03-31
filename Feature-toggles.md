@@ -5,7 +5,7 @@ Feature Toggles enable new and experimental features for only a few users or one
 ## How to use OFN Feature Toggles
 
 
-[Flipper](https://github.com/jnunemaker/flipper) is a small tool with its own UI that we use to manage feature toggling and that can be configured at instance level. The UI is enabled for admin users and can be seen at `/admin/feature-toggle`. Examples:
+[Flipper](https://github.com/jnunemaker/flipper) is a small tool with its own UI that we use to manage feature toggling and that can be configured at instance level. The UI is enabled for admin users and can be seen at `/admin/feature-toggle` (note you need to be logged in). Examples:
 
 * https://staging.openfoodnetwork.org.au/admin/feature-toggle/features
 * https://staging.coopcircuits.fr/admin/feature-toggle/features
