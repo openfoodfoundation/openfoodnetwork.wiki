@@ -1,0 +1,1 @@
+This section contains a first attempt to gather information on the Shopify/OFN integration, and provide an overview on features and setup steps.
