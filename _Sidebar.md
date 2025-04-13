@@ -62,6 +62,7 @@
 * [[Data migration]]
 * [[Data model diagram (ERD)]]
 * [[Stripe]]
+* [[DFC Guide]]
 
 **Instance-specific configuration**
 * [[Locale and sample data]]
