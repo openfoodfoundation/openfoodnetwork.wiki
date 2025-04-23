@@ -74,45 +74,19 @@ If you don't ever use docs for gems (I don't), you can disable installation of d
 
     $ echo "gem: --no-document" >> ~/.gemrc
 
-## Step 5. RVM
-Ruby Version Manager is a very useful tool which facilitates the management of ruby configuration on a per-project basis, allowing any number of setups using different versions of ruby, rails or gems to be used on the same machine relatively seamlessly.
+## Step 5. Ruby version manager
+A Ruby version manager facilitates the management of ruby configuration on a per-project basis, allowing any number of setups using different versions of ruby, rails or gems to be used on the same machine relatively seamlessly.
 
-For any other OSX version, the process to download and install RVM uses [gpg](https://en.wikipedia.org/wiki/GNU_Privacy_Guard) to verify the integrity of the RVM installer. It might be worth checking the [RVM homepage](https://rvm.io/) to ensure this is still the correct process to follow. You can install gpg using Homebrew:
+rbenv is recommended, you can install with the included script:
 
-    $ brew install gpg
-    $ brew doctor
+```
+script/rbenv-install.sh
+```
+(for zsh you might need to [update your `.zshrc` file](https://github.com/rbenv/rbenv?tab=readme-ov-file#shell-completions))
 
-Download the public key for the RVM installer (again, probably worth checking the [RVM homepage](https://rvm.io/) for up to date instructions):
+This will install rbenv and proceed to install the version of Ruby required by the `.ruby-version` file.
 
-    $ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
-
-In OSX El Capitan use this command instead:
-    $ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
-
-If this step fails see the gpg troubleshooting section at the bottom of this page.
-
-To install RVM and the latest version of ruby and rails, which is probably a good idea, use the following command. NOTE: RVM can globally install the latest versions of ruby and rails for you here, see the [RVM install docs](https://rvm.io/rvm/install) for more information. NOTE: the leading backslash is used to directly call the curl binary and ignore any alias for 'curl' you may have set up.
-
-    $ \curl -sSL https://get.rvm.io | bash -s stable --autolibs=enable
-
-When that is done you should be able to restart your terminal OR load the rvm binary into your shell with:
-
-    $ source ~/.rvm/scripts/rvm
-
-Then run:
-
-    $ type rvm | head -1
-
-Which should give you `rvm is a function` if everything went well.
-
-## Step 6. Installing the required version of ruby
-OFN will require a specific version of Ruby. The ruby version required is stored in a file in the root folder of the project repository called [.ruby-version](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/.ruby-version). You can check the version and install it into RVM like this:
-
-    $ rvm install 2.7.3
-
-If you are still getting openssl issues here despite installing rvm with autolibs enabled, see the troubleshooting section below.
-
-## Step 7. Installing the required version of Node
+## Step 6. Installing the required version of Node
 It's recommended to use [Nodenv](https://github.com/nodenv/nodenv) to manage the Node version, based on the `.node-version` file.
 
 Use the [installation instructions in the readme](https://github.com/nodenv/nodenv#installation), ensuring you follow all steps.
@@ -121,14 +95,17 @@ Once installed, you can install the current version:
 
     $ nodenv install
 
+## Step 7. Install Yarn
+See https://yarnpkg.com/getting-started/install
+
 ## Step 8. Verify environment
 
 Run each of the following just to check that you get sensible numbers out of each of them:
 
     $ git --version
-    $ rvm -v
     $ ruby -v
     $ node -v
+    $ yarn -v
 
 ## Step 9: Installing And Setting up Postgres
 We now have ruby and rails installed, but we still require postgres, which can be installed with Homebrew:
