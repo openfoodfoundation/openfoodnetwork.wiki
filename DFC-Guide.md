@@ -49,5 +49,6 @@ Select enterprise to import into
 
 - [DFC Authentication page (Les Communs/KeyCloak)](https://login.lescommuns.org/auth/realms/data-food-consortium/account/#/)
 - [DFC object model](https://docs.google.com/presentation/d/157i0ySW3T89KviZHmderXl7X0ywuvtz0QunaHJcEF_Q/edit?slide=id.g39f6d554c3_0_7#slide=id.g39f6d554c3_0_7)
+- [DFC/OFN/Shopify order states](https://docs.google.com/spreadsheets/u/0/d/1jP6Wc5cx6uuuJZR6vGKffNzuypGNxBHFYodO74GGWak/htmlview?pli=1)
 
 
