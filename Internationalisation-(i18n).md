@@ -2,7 +2,7 @@
 
 The OFN is available in [several languages](http://community.openfoodnetwork.org/t/localisation-ofn-in-your-language/397). You can help translating at our Transifex project [open-food-foundation/open-food-network](https://www.transifex.com/open-food-foundation/open-food-network/). You can just sign up, connect to this project and start translating in your language. 
 
-If your language doesn't exist yet, one of the Transifex admins has to add it. Also ask the Transifex admins if you would like to be a reviewer or maintainer of a certain language. You find the Transifex admins in the `#multilingual` channel on [Slack](https://openfoodnetwork.org/slack-invite):
+If your language doesn't exist yet, one of the Transifex admins has to add it. Also ask the Transifex admins if you would like to be a reviewer or maintainer of a certain language. You find the Transifex admins in the `#translations` channel on [Slack](https://openfoodnetwork.org/slack-invite):
 
 - maikel
 - sigmundpetersen
