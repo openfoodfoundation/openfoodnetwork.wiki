@@ -24,4 +24,4 @@ The ability to run the test suite at any point is very useful when bisecting and
 
 ## Examples of great commits
 
-* [Notify only about slow reports](https://github.com/openfoodfoundation/openfoodnetwork/pull/10732/commits/1561d33e5b6578d3da8d83aac38a80da5630fcbb)
+* [Notify only about slow reports](https://github.com/openfoodfoundation/openfoodnetwork/pull/10732/commits/cf5a8a26ce45e69f5fd175b901c29444aa49ad3f)
