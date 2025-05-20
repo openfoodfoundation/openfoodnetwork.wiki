@@ -23,6 +23,13 @@ This section contains a first attempt to gather information on the Shopify/OFN i
 
 ![image](https://github.com/user-attachments/assets/5bdc8716-27ef-4198-a64f-998a625e9404)
 
+**Troubleshoot**
+
+If you're getting an error stating that the account is already being used elsewhere, you can:
+- visit https://login.lescommuns.org/auth/realms/data-food-consortium/account/#/
+- verify the account is being used under [Applications](https://login.lescommuns.org/auth/realms/data-food-consortium/account/#/applications)
+- eventually disconnect the account and try again
+
 ## Which server can I use?
 
 Connecting with DFC should be possible with all three available staging servers (AU, UK, FR).
