@@ -86,7 +86,8 @@ yarn upgrade --latest cable_ready
 
 # Examples
 Pages using Stimulus or Reflex include:
-* [[Bulk Edit Products admin interface]]
+* [[Bulk Edit Products admin interface]] (Admin > Products)
+* Bulk Orders Management (Admin > Orders)
 
 # CableReady
 wtf.. there's more.
