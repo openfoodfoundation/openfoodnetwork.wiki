@@ -53,7 +53,9 @@ npx ndb yarn jest spec/javascripts/stimulus/my_controller_test.js
 ```
 
 # ~~StimulusReflex~~
-Update 2024-04-04: We are considering alternatives for the SR stack, due to its inability to guarantee a response to requests made. Please discuss any work regarding StimulusReflex in #dev before starting.
+Update 2024-04-04: We are considering alternatives for StimulusReflex and CableReady, because they use WebSockets are are unable to guarantee a response to requests made. We have found that responses to important commands (eg [print invoice](https://github.com/openfoodfoundation/openfoodnetwork/issues/13368#issuecomment-2958493976)) are intermittently lost, particularly if server is under load.
+Please discuss any work regarding this in #dev before starting.
+
 
 ----
 Documentation : https://docs.stimulusreflex.com/ 
@@ -89,5 +91,6 @@ Pages using Stimulus or Reflex include:
 * [[Bulk Edit Products admin interface]] (Admin > Products)
 * Bulk Orders Management (Admin > Orders)
 
-# CableReady
-wtf.. there's more.
+# ~~CableReady~~
+wtf.. there's more.. eg in Bulk Orders Management page.
+Avoid using CableReady due to same issues as StimulusReflex.
