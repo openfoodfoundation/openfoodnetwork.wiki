@@ -28,6 +28,7 @@
 * [[Code Conventions]]
 * [[Database migrations]]
 * [[Testing and Rspec Tips]]
+* [[Testing GitHub Actions Locally with act]]
 * [[Automated Testing Gotchas]]
 * [[Rubocop]]
 * [[Angular and OFN]]
