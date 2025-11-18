@@ -31,6 +31,33 @@ We are using imagemagick and libvips for image processing.
 	gem install bundler
 	rbenv rehash
 
+### Alternatively, you may use single version manager (asdf)
+For those who want to use the single version manager to manage both ruby and node versions, you may follow these steps:
+
+    git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.18.0
+
+    echo '. "$HOME/.asdf/asdf.sh"' >> ~/.bashrc
+    echo '. "$HOME/.asdf/internal/completions/asdf.bash"' >> ~/.bashrc
+
+    source ~/.bashrc
+
+    asdf --version
+
+    # Add Plugins
+    asdf plugin add ruby
+    asdf plugin add nodejs
+
+    asdf install ruby <version in .ruby-version>
+    asdf install nodejs <version in .node-version>
+
+    ruby -v
+    node -v
+
+    npm install -g yarn
+
+So now ruby, node and yarn are installed via asdf version manager. Last step we need to do is to add a config to support rbenv and nodeenv version files with asdf. For that we need to make sure `${HOME}/.asdfrc` should have `legacy_version_file = yes` present in it.
+
+
 ## Step 2. Install PostgreSQL and Redis
 This will install PostgreSQL, the database that OFN uses, and Redis, which is used for caching. It also installs a supporting library for PostgreSQL.
 
