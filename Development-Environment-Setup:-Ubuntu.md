@@ -32,7 +32,7 @@ We are using imagemagick and libvips for image processing.
 	rbenv rehash
 
 ### Alternatively, you may use single version manager (asdf)
-If you want to use the single version manager like asdf to manage both ruby and node versions, you may follow these steps:
+If you want to use the single version manager like [asdf](https://asdf-vm.com/guide/introduction.html) to manage both ruby and node versions, you may follow these steps:
 
     git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.18.0
 
