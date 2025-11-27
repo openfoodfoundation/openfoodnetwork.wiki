@@ -23,12 +23,20 @@ This section contains a first attempt to gather information on the Shopify/OFN i
 
 ![image](https://github.com/user-attachments/assets/5bdc8716-27ef-4198-a64f-998a625e9404)
 
-**Troubleshoot**
+## Troubleshoot :wrench: 
 
-If you're getting an error stating that the account is already being used elsewhere, you can:
+1) If you're getting an error stating that the account is already being used elsewhere, you can:
 - visit https://login.lescommuns.org/auth/realms/data-food-consortium/account/#/
 - verify the account is being used under [Applications](https://login.lescommuns.org/auth/realms/data-food-consortium/account/#/applications)
 - eventually disconnect the account and try again
+
+2) If your're getting 403 Faraday error - Backorder failed (seen on Bugnsnag notifications, and per Email)
+
+The hub's email needs to be added to the customer list (on the Shopify profile), and respectively approved:
+
+<img width="2277" height="187" alt="image" src="https://github.com/user-attachments/assets/d05cfd68-0fb9-4c4c-bce6-fc7b4b22f983" />
+
+So, login to the Shopify account; visit the authorized customers section (to be verified...), add the Hub's email and approve it. The error should now stop occurring.
 
 ## Which server can I use?
 
