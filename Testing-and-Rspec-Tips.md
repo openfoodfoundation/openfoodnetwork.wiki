@@ -1,6 +1,9 @@
 Please add to this collection of tips and tutorials as you find them.
 
 <h2>Conventions and Tips</h2>
+##### Controller vs Request specs
+The codebase has mostly controller specs, but we have decided to preference request specs because they offer a more complete test. Where possible, please write new tests as **request** specs, and migrate old controller specs to request where it makes sense.
+
 <h5>Let</h5>
 The "let" statements here are a particular syntax for defining data in rspec. For a description of how "let" statements work, see the RSpec docs here: https://www.relishapp.com/rspec/rspec-core/v/2-11/docs/helper-methods/let-and-let
 
