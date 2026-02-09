@@ -84,4 +84,4 @@
 * [[Design tools]]
 
 **Product**
-* [[Competitors and inspiration]]
+* [[Similar products]]
