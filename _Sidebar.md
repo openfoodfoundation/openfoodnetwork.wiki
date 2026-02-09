@@ -82,3 +82,6 @@
 * [[Design styleguide: navigation and menus]]
 * [[Design styleguide: tables]]
 * [[Design tools]]
+
+**Product**
+* [[Competitors and inspiration]]
