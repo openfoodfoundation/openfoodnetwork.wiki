@@ -81,6 +81,7 @@
 * [[Design styleguide: links and buttons]]
 * [[Design styleguide: navigation and menus]]
 * [[Design styleguide: tables]]
+* [[Design - email templates]]
 * [[Design tools]]
 
 **Product**
