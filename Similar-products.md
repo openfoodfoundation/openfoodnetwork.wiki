@@ -5,3 +5,8 @@ https://sustainablemarket.ca/
 https://www.socleo.com/
 https://home.localfoodmarketplace.com/
 https://www.loonity.com/
+
+
+b2b
+https://www.hogashop.ch/?l=en
+https://www.fresho.com/
