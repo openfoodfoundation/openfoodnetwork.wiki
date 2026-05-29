@@ -35,6 +35,8 @@ sudo apt install --yes\
      postgresql\
      redis\
 
+sudo -u postgres psql -c "CREATE USER ofn WITH SUPERUSER CREATEDB PASSWORD 'f00d'"
+
 git clone https://github.com/openfoodfoundation/openfoodnetwork.git
 cd openfoodnetwork
 
