@@ -26,8 +26,8 @@ We are using imagemagick and libvips for image processing.
 	echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
 	exec $SHELL
 	   
-	rbenv install 3.2.9
-	rbenv global 3.2.9
+	rbenv install 3.4.8
+	rbenv global 3.4.8
 	gem install bundler
 	rbenv rehash
 
