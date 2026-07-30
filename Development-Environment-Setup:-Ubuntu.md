@@ -1,8 +1,8 @@
 ## Intro
-This guide will help you set up a development environment for OFN on Ubuntu 22.04 LTS or Ubuntu 20.04 LTS.
+This guide will help you set up a development environment for OFN on Ubuntu 22.04 LTS or Ubuntu 20.04 LTS. These instructions work on Ubuntu 26.04 as well with a couple of updates (install cmake and libjitterentropy3-dev) as tested on 30/07/2026.
 
 ## Step 1. Install Ruby, Node.js, Yarn, and rbenv
-Updated on 30/07/2026 for Ubuntu 26.04
+
 This section is based on instructions [here (22.04)](https://gorails.com/setup/ubuntu/22.04) and [here (20.04)](https://gorails.com/setup/ubuntu/20.04). Those instructions include a section on configuring git. That is optional, but may be useful to you. Rails does not need to be installed now. It is installed by a setup script in a later step.
 
 The version of Ruby used in OFN is [shown here](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/.ruby-version). At the time of writing it is 3.4.8. If it has changed, the commands below starting with `rbenv` will need to be adjusted ([and this guide updated](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/CONTRIBUTING.md)).
