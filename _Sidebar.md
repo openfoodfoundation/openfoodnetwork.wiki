@@ -53,6 +53,7 @@
 * [[Product amounts units]]
 * [[Stripe]]
 * [[Maps]]
+* [[Variant tags]]
 
 
 **Data and APIs**
